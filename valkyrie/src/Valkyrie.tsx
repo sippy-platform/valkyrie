@@ -1,4 +1,4 @@
-import { type ComponentPropsWithoutRef } from "react";
+import { type ComponentPropsWithoutRef, type CSSProperties, forwardRef } from "react";
 
 import { type IValkyrie, viCircleQuestion } from ".";
 
@@ -12,24 +12,39 @@ interface ValkyrieProps {
   bounce?: boolean;
 }
 
-export default function Valkyrie({
-  flip = undefined,
-  icon,
-  rotate = undefined,
-  spin = undefined,
-  beat = undefined,
-  fade = undefined,
-  bounce = undefined,
-  className,
-  style,
-  ...props
-}: ValkyrieProps & Omit<ComponentPropsWithoutRef<"span">, "children" | "dangerouslySetInnerHTML">) {
+export type ValkyrieComponentProps = ValkyrieProps &
+  Omit<ComponentPropsWithoutRef<"span">, "children" | "dangerouslySetInnerHTML">;
+
+// forwardRef keeps refs working on every supported React version (>=16.14), including React 19
+const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Valkyrie(
+  {
+    flip = undefined,
+    icon,
+    rotate = undefined,
+    spin = undefined,
+    beat = undefined,
+    fade = undefined,
+    bounce = undefined,
+    className,
+    style,
+    ...props
+  },
+  ref,
+) {
+  // The icon is the span's only content: drop children / dangerouslySetInnerHTML from untyped (JS) callers,
+  // which would otherwise make React throw
+  const {
+    children: _children,
+    dangerouslySetInnerHTML: _dangerouslySetInnerHTML,
+    ...spanProps
+  } = props as ComponentPropsWithoutRef<"span">;
+
   // Use fallback icon if icon is not provided or invalid
   const resolvedIcon = icon && icon.data ? icon : viCircleQuestion;
   const isFallback = !icon || !icon.data;
 
-  const rotateStyle =
-    rotate !== undefined && rotate !== false ? ({ "--vi-rotate": `${rotate}deg` } as React.CSSProperties) : {};
+  const rotateStyle: CSSProperties =
+    rotate !== undefined && rotate !== false ? ({ "--vi-rotate": `${rotate}deg` } as CSSProperties) : {};
 
   const classes = [
     className,
@@ -49,10 +64,13 @@ export default function Valkyrie({
 
   return (
     <span
-      {...props}
+      {...spanProps}
+      ref={ref}
       className={classes}
       style={{ ...rotateStyle, ...style }}
       dangerouslySetInnerHTML={{ __html: resolvedIcon.data }}
     />
   );
-}
+});
+
+export default Valkyrie;
