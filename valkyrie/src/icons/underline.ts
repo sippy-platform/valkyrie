@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viUnderline: {
-  name: "underline";
-  paths: IValkyriePath[];
+  readonly name: "underline";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "underline",
   paths: [

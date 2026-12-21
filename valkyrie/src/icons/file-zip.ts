@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFileZip: {
-  name: "file-zip";
-  paths: IValkyriePath[];
+  readonly name: "file-zip";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "file-zip",
   paths: [

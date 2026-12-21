@@ -231,8 +231,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       cva:
-        specifier: 1.0.0-beta.4
-        version: 1.0.0-beta.4(typescript@7.1.2)
+        specifier: 1.0.0-beta.12
+        version: 1.0.0-beta.12(typescript@7.1.2)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -1558,10 +1558,10 @@ packages:
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
-  cva@1.0.0-beta.4:
-    resolution: {integrity: sha512-F/JS9hScapq4DBVQXcK85l9U91M6ePeXoBMSp7vypzShoefUBxjQTo3g3935PUHgQd+IW77DjbPRIxugy4/GCQ==}
+  cva@1.0.0-beta.12:
+    resolution: {integrity: sha512-Xn85p3Jyr4oVh5t69/9uOyKlEazrYdolpXXPB1bpr5apy1MS76lde5ET/WLRk3TZNldsXnj/e4Dpyh1NXFSgUg==}
     peerDependencies:
-      typescript: '>= 4.5.5'
+      typescript: '>= 6.0.0'
     peerDependenciesMeta:
       typescript:
         optional: true
@@ -3359,7 +3359,7 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  cva@1.0.0-beta.4(typescript@7.1.2):
+  cva@1.0.0-beta.12(typescript@7.1.2):
     dependencies:
       clsx: 2.1.1
     optionalDependencies:

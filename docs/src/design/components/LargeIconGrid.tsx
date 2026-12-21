@@ -1,7 +1,7 @@
-import Valkyrie, { type IValkyrie } from "@sippy-platform/valkyrie";
+import Valkyrie, { type IValkyrieIcon } from "@sippy-platform/valkyrie";
 import clsx from "clsx";
 
-export function LargeIconGrid({ icon }: { icon: IValkyrie }) {
+export function LargeIconGrid({ icon }: { icon: IValkyrieIcon }) {
   return (
     <div className="rounded-2xl border border-white/60 bg-white/40 p-8 backdrop-blur-xl">
       <div

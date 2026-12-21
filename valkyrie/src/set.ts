@@ -757,4 +757,4 @@ export const valkyrieSet = [
   viWindows,
   viXmark,
   viYealink,
-];
+] as const;

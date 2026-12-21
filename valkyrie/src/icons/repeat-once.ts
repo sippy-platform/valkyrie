@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viRepeatOnce: {
-  name: "repeat-once";
-  paths: IValkyriePath[];
+  readonly name: "repeat-once";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "repeat-once",
   paths: [

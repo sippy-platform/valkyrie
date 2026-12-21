@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viLifeRing: {
-  name: "life-ring";
-  paths: IValkyriePath[];
+  readonly name: "life-ring";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "life-ring",
   paths: [

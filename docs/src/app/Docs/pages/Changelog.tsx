@@ -54,11 +54,10 @@ export default function Changelog() {
           "phone",
           "rectangle-p",
         ]}
-        renamedIcons={[{ old: "bel", new: "bell" }]}
       />
       <Release
-        name="Valkyrie 1.1"
-        version="1.1.0"
+        name="Valkyrie 2.0"
+        version="2.0.0"
         date="21 December 2026"
         renamedIcons={[{ old: "bel", new: "bell" }]}
         added={[
@@ -67,6 +66,8 @@ export default function Changelog() {
           "The SVG files can now be imported directly from `@sippy-platform/valkyrie/icons/*.svg`.",
           "Every icon can now be imported from its own path, for example `@sippy-platform/valkyrie/icons/xmark`.",
           "Icons are now hidden from screen readers by default. Pass `aria-label` or `title` to give an icon an accessible name instead.",
+          "The `ValkyrieComponentProps` type is now exported, so you can type the props of your own components that wrap `Valkyrie`.",
+          "The `Valkyrie` component now logs a warning in the console when it shows the fallback icon because its `icon` is missing or not a Valkyrie icon.",
         ]}
         changed={[
           "`rotate`, `flip`, and the animations can now be combined.",
@@ -77,6 +78,8 @@ export default function Changelog() {
           "All CSS now lives in the `valkyrie` cascade layer, so your own CSS overrides it without needing a more specific selector.",
           "The `Valkyrie` component now renders the icon's SVG itself instead of injecting it as HTML.",
           "The `name` of an icon now matches its file name, for example `arrow-up` instead of `arrow_up`.",
+          "Renames the `IValkyrie` type to `IValkyrieIcon`, and the `Valkyrie` type (the union of all icon names) to `IValkyrieName`.",
+          "Icons and `valkyrieSet` are now typed as read-only, and `IValkyrieNameSubset` now also accepts read-only arrays.",
         ]}
         removed={[
           "`valkyrieSet` is no longer exported from the main entry. Import it from `@sippy-platform/valkyrie/set` instead.",

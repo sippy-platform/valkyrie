@@ -22,7 +22,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-pacer": "^0.24.1",
     "clsx": "^2.1.1",
-    "cva": "1.0.0-beta.4",
+    "cva": "1.0.0-beta.12",
     "react": "catalog:",
     "react-dom": "catalog:",
     "react-router": "^8.5.5",

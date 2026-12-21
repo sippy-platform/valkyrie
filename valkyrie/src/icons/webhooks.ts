@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viWebhooks: {
-  name: "webhooks";
-  paths: IValkyriePath[];
+  readonly name: "webhooks";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "webhooks",
   paths: [

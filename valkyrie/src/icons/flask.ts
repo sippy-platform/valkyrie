@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFlask: {
-  name: "flask";
-  paths: IValkyriePath[];
+  readonly name: "flask";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "flask",
   paths: [

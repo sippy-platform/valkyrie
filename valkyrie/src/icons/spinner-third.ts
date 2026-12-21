@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSpinnerThird: {
-  name: "spinner-third";
-  paths: IValkyriePath[];
+  readonly name: "spinner-third";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "spinner-third",
   paths: [

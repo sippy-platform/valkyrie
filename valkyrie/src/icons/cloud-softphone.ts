@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCloudSoftphone: {
-  name: "cloud-softphone";
-  paths: IValkyriePath[];
+  readonly name: "cloud-softphone";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "cloud-softphone",
   paths: [

@@ -2132,7 +2132,7 @@ const icons = [
   },
   {
     component: "viPenToSquare",
-    categories: ["business", "design", "editing", "writing"],
+    categories: ["design", "office-tools", "writing"],
     tags: ["edit", "compose"],
     slug: "pen-to-square",
     icon: viPenToSquare,
@@ -2426,7 +2426,7 @@ const icons = [
   },
   {
     component: "viRectangleP",
-    categories: ["letters-numbers"],
+    categories: ["punctuation-symbols"],
     tags: [],
     slug: "rectangle-p",
     icon: viRectangleP,
@@ -2608,14 +2608,14 @@ const icons = [
   },
   {
     component: "viSparkle",
-    categories: ["design", "marketing", "shapes", "weather"],
+    categories: ["design", "shapes", "weather"],
     tags: ["star", "twinkle", "ai"],
     slug: "sparkle",
     icon: viSparkle,
   },
   {
     component: "viSparkles",
-    categories: ["gaming", "design", "marketing", "weather"],
+    categories: ["design", "entertainment", "weather"],
     tags: ["star", "twinkle", "ai"],
     slug: "sparkles",
     icon: viSparkles,

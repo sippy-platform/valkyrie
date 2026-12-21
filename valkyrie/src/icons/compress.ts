@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCompress: {
-  name: "compress";
-  paths: IValkyriePath[];
+  readonly name: "compress";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "compress",
   paths: [

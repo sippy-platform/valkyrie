@@ -1,88 +1,109 @@
 import { useCallback, useMemo, useState } from "react";
 import { useSearchParams } from "react-router";
 
-import { useDebouncedCallback } from "@tanstack/react-pacer";
+import { useDebouncer } from "@tanstack/react-pacer";
+
+type ParamsUpdater = (params: URLSearchParams) => void;
+
+function parsePage(value: string | null) {
+  const page = Number(value);
+
+  return Number.isInteger(page) && page >= 1 ? page : 1;
+}
 
 export function useFilters() {
   const [searchParams, setSearchParams] = useSearchParams();
 
-  const initial = {
-    page: 1,
-    search: "",
-    categories: [] as string[],
-  };
+  const query = useMemo(
+    () => ({
+      page: parsePage(searchParams.get("page")),
+      search: searchParams.get("search") ?? "",
+      categories: searchParams.getAll("categories"),
+    }),
+    [searchParams],
+  );
 
-  const [searchValue, setSearchValue] = useState("");
+  // The input value runs ahead of the debounced URL while typing; start from the URL so ?search= links fill the box
+  const [searchValue, setSearchValue] = useState(query.search);
+  const [syncedSearch, setSyncedSearch] = useState(query.search);
 
-  const query = useMemo(() => {
-    const page = Number(searchParams.get("page") ?? initial.page);
-    const search = searchParams.get("search") ?? initial.search;
-    const categories = searchParams.getAll("categories");
+  // When the URL's search changes on its own (back/forward, a link), show it in the box
+  if (query.search !== syncedSearch) {
+    setSyncedSearch(query.search);
+    setSearchValue(query.search);
+  }
 
-    return { page, search, categories };
-  }, [initial.page, initial.search, searchParams]);
-
-  const debouncedUpdate = useDebouncedCallback(
-    (updater: (params: URLSearchParams) => void) => {
+  const updateParams = useCallback(
+    (updater: ParamsUpdater) => {
       setSearchParams((prev) => {
         const next = new URLSearchParams(prev);
         updater(next);
         return next;
       });
     },
-    { wait: 300 },
+    [setSearchParams],
   );
+
+  // Only typing is debounced; clicks (pages, categories, reset) update the URL right away
+  const searchDebouncer = useDebouncer(updateParams, { wait: 300 });
 
   const setPage = useCallback(
     (page: number) => {
-      debouncedUpdate((params) => params.set("page", String(page)));
+      updateParams((params) => params.set("page", String(page)));
     },
-    [debouncedUpdate],
+    [updateParams],
   );
 
   const setSearch = useCallback(
     (value: string) => {
       setSearchValue(value);
-      debouncedUpdate((params) => {
-        params.set("page", "1");
+
+      const apply: ParamsUpdater = (params) => {
+        params.delete("page");
         if (value) {
           params.set("search", value);
         } else {
           params.delete("search");
         }
-      });
+      };
+
+      // Clearing the search is a deliberate action, so don't make it wait
+      if (value) {
+        searchDebouncer.maybeExecute(apply);
+      } else {
+        searchDebouncer.cancel();
+        updateParams(apply);
+      }
     },
-    [debouncedUpdate],
+    [searchDebouncer, updateParams],
   );
 
   const toggleCategory = useCallback(
     (category: string) => {
-      debouncedUpdate((params) => {
-        params.set("page", "1");
-
+      updateParams((params) => {
         const current = params.getAll("categories");
-        const exists = current.includes(category);
+        const next = current.includes(category)
+          ? current.filter((_category) => _category !== category)
+          : [...current, category];
 
+        params.delete("page");
         params.delete("categories");
-
-        const nextValue = exists ? current.filter((_category) => _category !== category) : [...current, category];
-
-        nextValue.forEach((_category) => params.append("categories", _category));
+        next.forEach((_category) => params.append("categories", _category));
       });
     },
-    [debouncedUpdate],
+    [updateParams],
   );
 
   const resetQuery = useCallback(() => {
-    debouncedUpdate((params) => {
-      params.set("page", String(initial.page));
-
+    // Drop a search that is still waiting, or it would bring the old query back after the reset
+    searchDebouncer.cancel();
+    setSearchValue("");
+    updateParams((params) => {
       params.delete("search");
       params.delete("page");
       params.delete("categories");
-      setSearchValue("");
     });
-  }, [debouncedUpdate, initial.page]);
+  }, [searchDebouncer, updateParams]);
 
   return {
     query,

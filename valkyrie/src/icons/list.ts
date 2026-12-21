@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viList: {
-  name: "list";
-  paths: IValkyriePath[];
+  readonly name: "list";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "list",
   paths: [

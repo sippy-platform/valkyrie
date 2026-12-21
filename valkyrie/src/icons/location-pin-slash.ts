@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viLocationPinSlash: {
-  name: "location-pin-slash";
-  paths: IValkyriePath[];
+  readonly name: "location-pin-slash";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "location-pin-slash",
   paths: [

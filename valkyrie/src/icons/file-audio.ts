@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFileAudio: {
-  name: "file-audio";
-  paths: IValkyriePath[];
+  readonly name: "file-audio";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "file-audio",
   paths: [

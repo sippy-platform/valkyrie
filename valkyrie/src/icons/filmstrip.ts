@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFilmstrip: {
-  name: "filmstrip";
-  paths: IValkyriePath[];
+  readonly name: "filmstrip";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "filmstrip",
   paths: [

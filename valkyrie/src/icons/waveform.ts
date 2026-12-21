@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viWaveform: {
-  name: "waveform";
-  paths: IValkyriePath[];
+  readonly name: "waveform";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "waveform",
   paths: [

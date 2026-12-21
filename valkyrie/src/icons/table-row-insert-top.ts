@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viTableRowInsertTop: {
-  name: "table-row-insert-top";
-  paths: IValkyriePath[];
+  readonly name: "table-row-insert-top";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "table-row-insert-top",
   paths: [

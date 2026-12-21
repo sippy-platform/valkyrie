@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viClock: {
-  name: "clock";
-  paths: IValkyriePath[];
+  readonly name: "clock";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "clock",
   paths: [

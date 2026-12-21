@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viBoxOpenFull: {
-  name: "box-open-full";
-  paths: IValkyriePath[];
+  readonly name: "box-open-full";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "box-open-full",
   paths: [

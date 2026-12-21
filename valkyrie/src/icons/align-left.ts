@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viAlignLeft: {
-  name: "align-left";
-  paths: IValkyriePath[];
+  readonly name: "align-left";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "align-left",
   paths: [

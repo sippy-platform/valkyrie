@@ -1,9 +1,11 @@
 // Generated file, run `pnpm icons`
+/** One path of an icon, drawn on a 16 by 16 canvas */
 export interface IValkyriePath {
-  d: string;
-  fillRule?: "evenodd";
+  readonly d: string;
+  readonly fillRule?: "evenodd";
 }
-export type Valkyrie =
+/** The name of every Valkyrie icon, which is also its file name */
+export type IValkyrieName =
   | "a-gum"
   | "address-book"
   | "align-center"
@@ -382,8 +384,10 @@ export type Valkyrie =
   | "windows"
   | "xmark"
   | "yealink";
-export interface IValkyrie {
-  name: Valkyrie;
-  paths: IValkyriePath[];
+/** An icon, as passed to the `icon` prop of the Valkyrie component */
+export interface IValkyrieIcon {
+  readonly name: IValkyrieName;
+  readonly paths: readonly IValkyriePath[];
 }
-export type IValkyrieNameSubset<T extends Readonly<IValkyrie[]>> = T[number]["name"];
+/** The names of the icons in a list of icons, for example `IValkyrieNameSubset<typeof myIcons>` */
+export type IValkyrieNameSubset<T extends readonly IValkyrieIcon[]> = T[number]["name"];

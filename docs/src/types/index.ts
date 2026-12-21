@@ -1,4 +1,4 @@
-import { type IValkyrie } from "@sippy-platform/valkyrie";
+import { type IValkyrieIcon } from "@sippy-platform/valkyrie";
 
 export interface IIcon {
   title: string;
@@ -13,11 +13,11 @@ export interface ILibraryIcon {
   categories: string[];
   tags: string[];
   slug: string;
-  icon: IValkyrie;
+  icon: IValkyrieIcon;
 }
 
 export interface IIconCategory {
   slug: string;
   title: string;
-  icon: IValkyrie;
+  icon: IValkyrieIcon;
 }

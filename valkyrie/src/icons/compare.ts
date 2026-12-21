@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCompare: {
-  name: "compare";
-  paths: IValkyriePath[];
+  readonly name: "compare";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "compare",
   paths: [
