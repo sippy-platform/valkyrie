@@ -1,4 +1,4 @@
-@keyframes spin-animation {
+@keyframes vi-spin-animation {
   from {
     transform: rotate(0deg);
   }
@@ -7,7 +7,7 @@
   }
 }
 
-@keyframes beat-animation {
+@keyframes vi-beat-animation {
   0%,
   90% {
     transform: scale(1);
@@ -17,7 +17,7 @@
   }
 }
 
-@keyframes fade-animation {
+@keyframes vi-fade-animation {
   0%,
   100% {
     opacity: 1;
@@ -27,7 +27,7 @@
   }
 }
 
-@keyframes bounce-animation {
+@keyframes vi-bounce-animation {
   0%,
   100% {
     translate: 0 -25%;
@@ -51,7 +51,6 @@
   overflow: visible;
   vertical-align: 0;
   flex-shrink: 0;
-  transition: inherit;
   rotate: var(--vi-rotate, 0deg);
 }
 
@@ -72,7 +71,7 @@
 
 /* Animation classes */
 .vi-spin {
-  animation-name: spin-animation;
+  animation-name: vi-spin-animation;
   animation-timing-function: var(--vi-animation-timing-function, linear);
   animation-duration: var(--vi-animation-duration, 2s);
   animation-iteration-count: var(--vi-animation-iteration-count, infinite);
@@ -84,21 +83,21 @@
 }
 
 .vi-beat {
-  animation-name: beat-animation;
+  animation-name: vi-beat-animation;
   animation-timing-function: var(--vi-animation-timing-function, ease-in-out);
   animation-duration: var(--vi-animation-duration, 1s);
   animation-iteration-count: var(--vi-animation-iteration-count, infinite);
 }
 
 .vi-fade {
-  animation-name: fade-animation;
+  animation-name: vi-fade-animation;
   animation-timing-function: var(--vi-animation-timing-function, ease-in-out);
   animation-duration: var(--vi-animation-duration, 1.5s);
   animation-iteration-count: var(--vi-animation-iteration-count, infinite);
 }
 
 .vi-bounce {
-  animation-name: bounce-animation;
+  animation-name: vi-bounce-animation;
   animation-duration: var(--vi-animation-duration, 1s);
   animation-iteration-count: var(--vi-animation-iteration-count, infinite);
 }
