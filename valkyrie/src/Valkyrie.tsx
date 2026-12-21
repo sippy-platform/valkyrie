@@ -43,6 +43,9 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
   const resolvedIcon = icon && icon.data ? icon : viCircleQuestion;
   const isFallback = !icon || !icon.data;
 
+  const isLabelled = !!(spanProps["aria-label"] || spanProps["aria-labelledby"] || spanProps.title);
+  const a11yProps = isLabelled ? { role: "img" } : { "aria-hidden": true };
+
   const rotateStyle: CSSProperties =
     rotate !== undefined && rotate !== false ? ({ "--vi-rotate": `${rotate}deg` } as CSSProperties) : {};
 
@@ -64,6 +67,7 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
 
   return (
     <span
+      {...a11yProps}
       {...spanProps}
       ref={ref}
       className={classes}

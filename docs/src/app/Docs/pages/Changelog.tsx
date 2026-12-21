@@ -11,6 +11,7 @@ export default function Changelog() {
           "Adds support for `prefers-reduced-motion`.",
           "The `Valkyrie` component now supports `ref`, which is passed on to its `span` element.",
           "The SVG files can now be imported directly from `@sippy-platform/valkyrie/icons/*.svg`.",
+          "Icons are now hidden from screen readers by default. Pass `aria-label` or `title` to give an icon an accessible name instead.",
         ]}
         changed={[
           "`rotate`, `flip`, and the animations can now be combined.",
