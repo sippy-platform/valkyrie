@@ -23,7 +23,7 @@ export default function Valkyrie({
   className,
   style,
   ...props
-}: ValkyrieProps & ComponentPropsWithoutRef<"span">) {
+}: ValkyrieProps & Omit<ComponentPropsWithoutRef<"span">, "children" | "dangerouslySetInnerHTML">) {
   // Use fallback icon if icon is not provided or invalid
   const resolvedIcon = icon && icon.data ? icon : viCircleQuestion;
   const isFallback = !icon || !icon.data;
@@ -49,10 +49,10 @@ export default function Valkyrie({
 
   return (
     <span
+      {...props}
       className={classes}
       style={{ ...rotateStyle, ...style }}
       dangerouslySetInnerHTML={{ __html: resolvedIcon.data }}
-      {...props}
     />
   );
 }
