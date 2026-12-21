@@ -71,6 +71,5 @@
       "not dead",
       "not ie <= 11"
     ]
-  },
-  "packageManager": "pnpm@11.10.0"
+  }
 }
