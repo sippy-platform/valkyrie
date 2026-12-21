@@ -17,6 +17,9 @@ const pagesDir = join(__dirname, "../../docs/public/data/icons/");
 
 const VERBOSE = process.argv.includes("--verbose");
 
+// Strip any prerelease suffix ("2.0.0-alpha.2" -> "2.0.0"); versions without one are used as-is
+const RELEASE_VERSION = pkg.version.split("-")[0];
+
 function capitalizeFirstLetter(string) {
   return (string.charAt(0).toUpperCase() + string.slice(1)).split("-").join(" ");
 }
@@ -30,8 +33,8 @@ async function main(file) {
   "title": "${iconTitle}",
   "categories": [],
   "tags": [],
-  "created": "${pkg.version.substring(0, pkg.version.indexOf("-"))}",
-  "updated": "${pkg.version.substring(0, pkg.version.indexOf("-"))}"
+  "created": "${RELEASE_VERSION}",
+  "updated": "${RELEASE_VERSION}"
 }`;
 
   try {
