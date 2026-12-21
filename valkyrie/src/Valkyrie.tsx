@@ -32,7 +32,7 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
   ref,
 ) {
   // The icon is the span's only content: drop children / dangerouslySetInnerHTML from untyped (JS) callers,
-  // which would otherwise make React throw
+  // which would otherwise replace the icon or make React throw
   const {
     children: _children,
     dangerouslySetInnerHTML: _dangerouslySetInnerHTML,
@@ -40,8 +40,8 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
   } = props as ComponentPropsWithoutRef<"span">;
 
   // Use fallback icon if icon is not provided or invalid
-  const resolvedIcon = icon && icon.data ? icon : viCircleQuestion;
-  const isFallback = !icon || !icon.data;
+  const isFallback = !icon?.paths?.length;
+  const resolvedIcon = isFallback ? viCircleQuestion : icon;
 
   const isLabelled = !!(spanProps["aria-label"] || spanProps["aria-labelledby"] || spanProps.title);
   const a11yProps = isLabelled ? { role: "img" } : { "aria-hidden": true };
@@ -66,14 +66,13 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
     .join(" ");
 
   return (
-    <span
-      {...a11yProps}
-      {...spanProps}
-      ref={ref}
-      className={classes}
-      style={{ ...rotateStyle, ...style }}
-      dangerouslySetInnerHTML={{ __html: resolvedIcon.data }}
-    />
+    <span {...a11yProps} {...spanProps} ref={ref} className={classes} style={{ ...rotateStyle, ...style }}>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+        {resolvedIcon.paths.map(({ d, fillRule }, index) => (
+          <path key={index} d={d} fillRule={fillRule} />
+        ))}
+      </svg>
+    </span>
   );
 });
 

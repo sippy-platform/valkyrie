@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 // Generates src/ValkyrieIcons.ts from the (SVGO-optimized) SVG files in icons/.
-// The output is written already formatted, so regenerating only changes the lines of icons that changed.
+// `pnpm icons:ts` formats the output afterwards, so regenerating only changes the lines of icons that changed.
 
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { basename, dirname, join } from "node:path";
@@ -22,6 +22,43 @@ const toConstName = (slug) =>
 /** "arrow-up" -> "arrow_up" */
 const toIconName = (slug) => slug.replaceAll("-", "_");
 
+// Every icon is drawn on the same canvas; the React component renders this <svg> element itself
+const SVG_OPEN = '<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">';
+const SVG_CLOSE = "</svg>";
+
+function parsePaths(file, svg) {
+  if (!svg.startsWith(SVG_OPEN) || !svg.endsWith(SVG_CLOSE)) {
+    throw new Error(`Icon "${file}" must start with ${SVG_OPEN} (run \`pnpm icons:clean\` first).`);
+  }
+
+  const body = svg.slice(SVG_OPEN.length, -SVG_CLOSE.length);
+  const paths = [];
+  const pathPattern = /<path((?: [a-z-]+="[^"]*")+)\/>/y;
+  let match;
+  let end = 0;
+
+  while ((match = pathPattern.exec(body))) {
+    end = pathPattern.lastIndex;
+    const attributes = Object.fromEntries(
+      [...match[1].matchAll(/ ([a-z-]+)="([^"]*)"/g)].map(([, key, value]) => [key, value]),
+    );
+    const { d, "fill-rule": fillRule, ...rest } = attributes;
+
+    if (!d || Object.keys(rest).length > 0 || (fillRule !== undefined && fillRule !== "evenodd")) {
+      throw new Error(`Icon "${file}" has a <path> with unsupported attributes: ${match[0]}`);
+    }
+
+    paths.push(fillRule ? { d, fillRule } : { d });
+  }
+
+  // A failed sticky match resets lastIndex, so compare against the end of the last successful match
+  if (end !== body.length || paths.length === 0) {
+    throw new Error(`Icon "${file}" may only contain <path> elements.`);
+  }
+
+  return paths;
+}
+
 async function main() {
   console.time(picocolors.cyan("Icon generation finished"));
 
@@ -36,26 +73,24 @@ async function main() {
         throw new Error(`Invalid icon file name "${file}": use lowercase letters, digits and dashes only.`);
       }
 
-      const data = (await readFile(join(iconsDir, file), "utf8")).trim();
+      const svg = (await readFile(join(iconsDir, file), "utf8")).trim();
 
-      if (/[`\\]|\$\{/.test(data)) {
-        throw new Error(`Icon "${file}" contains characters that can't be placed in a template literal.`);
-      }
-
-      return { constName: toConstName(slug), name: toIconName(slug), data };
+      return { constName: toConstName(slug), name: toIconName(slug), paths: parsePaths(file, svg) };
     }),
   );
 
   const lines = ["// Generated file, run `pnpm icons`"];
 
-  for (const { constName, name, data } of icons) {
+  lines.push("export interface IValkyriePath {", "  d: string;", '  fillRule?: "evenodd";', "}");
+
+  for (const { constName, name, paths } of icons) {
     lines.push(
       `export const ${constName}: {`,
       `  name: "${name}";`,
-      `  data: string;`,
+      `  paths: IValkyriePath[];`,
       `} = {`,
       `  name: "${name}",`,
-      `  data: \`${data}\`,`,
+      `  paths: ${JSON.stringify(paths)},`,
       `};`,
     );
   }
@@ -65,7 +100,7 @@ async function main() {
     ...icons.map(({ name }, index) => `  | "${name}"${index === icons.length - 1 ? ";" : ""}`),
     "export interface IValkyrie {",
     "  name: Valkyrie;",
-    "  data: string;",
+    "  paths: IValkyriePath[];",
     "}",
     'export type IValkyrieNameSubset<T extends Readonly<IValkyrie[]>> = T[number]["name"];',
     "export const valkyrieSet = [",

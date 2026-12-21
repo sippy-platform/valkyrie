@@ -20,6 +20,10 @@ export default function Changelog() {
           "CSS transitions are no longer inherited from the parent element.",
           "React 16.14 or newer is now explicitly required.",
           "All CSS now lives in the `valkyrie` cascade layer, so your own CSS overrides it without needing a more specific selector.",
+          "The `Valkyrie` component now renders the icon's SVG itself instead of injecting it as HTML.",
+        ]}
+        removed={[
+          "Icons no longer have a `data` property with their SVG as a string. They now have `paths`, a list of the paths that make up the icon. To use an icon outside React, import its SVG file from `@sippy-platform/valkyrie/icons/*.svg`.",
         ]}
         fixed={[
           "Fixes a bug where Valkyrie would crash if you passed `children` to it.",

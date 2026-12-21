@@ -50,7 +50,7 @@
     "format:fix": "oxfmt",
     "icons": "pnpm icons:clean && pnpm icons:ts",
     "icons:clean": "svgo -f ./icons -o ./icons",
-    "icons:ts": "node scripts/generate-icons.js",
+    "icons:ts": "node scripts/generate-icons.js && oxfmt src/ValkyrieIcons.ts",
     "lib": "node scripts/generate-library.js && pnpm --filter valkyrie-docs exec oxfmt src/data/icons.ts",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
