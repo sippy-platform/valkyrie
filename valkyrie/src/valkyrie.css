@@ -54,6 +54,7 @@
   rotate: var(--vi-rotate, 0deg);
 }
 
+/* Fill the icon box exactly, without the inline baseline gap below the SVG */
 .vi-icon > svg {
   display: block;
   width: 100%;
