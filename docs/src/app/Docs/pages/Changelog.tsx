@@ -7,10 +7,24 @@ export default function Changelog() {
         name="Valkyrie 1.1"
         version="1.1.0"
         date="21 December 2026"
-        added={["Adds support for prefers-reduced-motion."]}
+        added={[
+          "Adds support for `prefers-reduced-motion`.",
+          "The `Valkyrie` component now supports `ref`, which is passed on to its `span` element.",
+          "The SVG files can now be imported directly from `@sippy-platform/valkyrie/icons/*.svg`.",
+        ]}
+        changed={[
+          "`rotate`, `flip`, and the animations can now be combined.",
+          "Animation names are now prefixed with `vi-`, for example `vi-spin-animation`, so they no longer clash with your own CSS.",
+          "The SVG of an icon no longer has the `vi` class.",
+          "CSS transitions are no longer inherited from the parent element.",
+          "React 16.14 or newer is now explicitly required.",
+        ]}
         fixed={[
-          "Fixes a bug where Valkyrie would crash if you passed children to it.",
+          "Fixes a bug where Valkyrie would crash if you passed `children` to it.",
           "Fixes a bug where webpack would ignore the CSS file.",
+          "Fixes the icon moving out of its box when its `line-height` was changed.",
+          "Fixes the `translate` icon containing an ID that could clash with other elements on the page.",
+          "Valkyrie will no longer demand you use Node.js 24 and pnpm when installing it in your project.",
         ]}
       />
       <Release
