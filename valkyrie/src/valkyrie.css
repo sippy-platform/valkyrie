@@ -30,11 +30,11 @@
 @keyframes bounce-animation {
   0%,
   100% {
-    transform: translateY(-25%);
+    translate: 0 -25%;
     animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
   }
   50% {
-    transform: none;
+    translate: none;
     animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
   }
 }
@@ -52,22 +52,22 @@
   vertical-align: 0;
   flex-shrink: 0;
   transition: inherit;
-  transform: rotate(var(--vi-rotate, 0deg));
+  rotate: var(--vi-rotate, 0deg);
 }
 
 /* Transform classes */
 .vi-rotate {
-  transition: transform var(--vi-transition-duration, 0.2s) var(--vi-transition-timing-function, ease-in-out);
+  transition: rotate var(--vi-transition-duration, 0.2s) var(--vi-transition-timing-function, ease-in-out);
 }
 
 .vi-flip {
-  transform: scale(-1);
+  scale: -1;
 }
 .vi-flip-x {
-  transform: scaleX(-1);
+  scale: -1 1;
 }
 .vi-flip-y {
-  transform: scaleY(-1);
+  scale: 1 -1;
 }
 
 /* Animation classes */
