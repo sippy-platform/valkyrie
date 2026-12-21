@@ -1,3 +1,5 @@
+import { basename } from "node:path";
+
 export default {
   multipass: true,
   js2svg: {
@@ -15,6 +17,13 @@ export default {
       },
     },
     "cleanupListOfValues",
+    {
+      name: "prefixIds",
+      params: {
+        delim: "-",
+        prefix: (_node, info) => `vi-${basename(info.path, ".svg")}`,
+      },
+    },
     {
       name: "removeAttrs",
       params: {
