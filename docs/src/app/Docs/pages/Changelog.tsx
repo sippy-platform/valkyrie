@@ -7,6 +7,7 @@ export default function Changelog() {
         name="Valkyrie 1.1"
         version="1.1.0"
         date="21 December 2026"
+        renamedIcons={[{ old: "bel", new: "bell" }]}
         added={[
           "Adds support for `prefers-reduced-motion`.",
           "The `Valkyrie` component now supports `ref`, which is passed on to its `span` element.",

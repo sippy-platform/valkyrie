@@ -53,7 +53,7 @@ export { viAt } from "./icons/at.js";
 export { viBackward } from "./icons/backward.js";
 export { viBarsUneven } from "./icons/bars-uneven.js";
 export { viBars } from "./icons/bars.js";
-export { viBel } from "./icons/bel.js";
+export { viBell } from "./icons/bell.js";
 export { viBlf } from "./icons/blf.js";
 export { viBold } from "./icons/bold.js";
 export { viBook } from "./icons/book.js";

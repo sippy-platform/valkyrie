@@ -52,7 +52,7 @@ import {
   viBackward,
   viBarsUneven,
   viBars,
-  viBel,
+  viBell,
   viBlf,
   viBold,
   viBook,
@@ -741,11 +741,11 @@ const icons = [
     icon: viBars,
   },
   {
-    component: "viBel",
+    component: "viBell",
     categories: ["alerts", "education", "social"],
     tags: ["notification"],
-    slug: "bel",
-    icon: viBel,
+    slug: "bell",
+    icon: viBell,
   },
   {
     component: "viBlf",

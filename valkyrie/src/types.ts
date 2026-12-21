@@ -57,7 +57,7 @@ export type Valkyrie =
   | "backward"
   | "bars_uneven"
   | "bars"
-  | "bel"
+  | "bell"
   | "blf"
   | "bold"
   | "book"

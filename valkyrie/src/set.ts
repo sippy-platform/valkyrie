@@ -52,7 +52,7 @@ import { viAt } from "./icons/at.js";
 import { viBackward } from "./icons/backward.js";
 import { viBarsUneven } from "./icons/bars-uneven.js";
 import { viBars } from "./icons/bars.js";
-import { viBel } from "./icons/bel.js";
+import { viBell } from "./icons/bell.js";
 import { viBlf } from "./icons/blf.js";
 import { viBold } from "./icons/bold.js";
 import { viBook } from "./icons/book.js";
@@ -421,7 +421,7 @@ export const valkyrieSet = [
   viBackward,
   viBarsUneven,
   viBars,
-  viBel,
+  viBell,
   viBlf,
   viBold,
   viBook,
