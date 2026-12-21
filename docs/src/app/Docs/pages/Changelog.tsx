@@ -24,6 +24,7 @@ export default function Changelog() {
         ]}
         removed={[
           "Icons no longer have a `data` property with their SVG as a string. They now have `paths`, a list of the paths that make up the icon. To use an icon outside React, import its SVG file from `@sippy-platform/valkyrie/icons/*.svg`.",
+          "Valkyrie is now only published as an ES module.",
         ]}
         fixed={[
           "Fixes a bug where Valkyrie would crash if you passed `children` to it.",
