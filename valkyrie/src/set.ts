@@ -38,6 +38,7 @@ import { viArrowRightToFile } from "./icons/arrow-right-to-file.js";
 import { viArrowRightToLine } from "./icons/arrow-right-to-line.js";
 import { viArrowRight } from "./icons/arrow-right.js";
 import { viArrowRotateRight } from "./icons/arrow-rotate-right.js";
+import { viArrowSplitUpAndRight } from "./icons/arrow-split-up-and-right.js";
 import { viArrowUpRightFromSquare } from "./icons/arrow-up-right-from-square.js";
 import { viArrowUpShortWide } from "./icons/arrow-up-short-wide.js";
 import { viArrowUpToCloud } from "./icons/arrow-up-to-cloud.js";
@@ -49,9 +50,11 @@ import { viArrowsUpRightAndDownLeftFromCenter } from "./icons/arrows-up-right-an
 import { viArrowsUpRightAndDownLeftToCenter } from "./icons/arrows-up-right-and-down-left-to-center.js";
 import { viAsterisk } from "./icons/asterisk.js";
 import { viAt } from "./icons/at.js";
+import { viBackspace } from "./icons/backspace.js";
 import { viBackward } from "./icons/backward.js";
 import { viBarsUneven } from "./icons/bars-uneven.js";
 import { viBars } from "./icons/bars.js";
+import { viBellRing } from "./icons/bell-ring.js";
 import { viBell } from "./icons/bell.js";
 import { viBlf } from "./icons/blf.js";
 import { viBold } from "./icons/bold.js";
@@ -90,6 +93,7 @@ import { viCircleInfo } from "./icons/circle-info.js";
 import { viCirclePerson } from "./icons/circle-person.js";
 import { viCirclePlus } from "./icons/circle-plus.js";
 import { viCircleQuestion } from "./icons/circle-question.js";
+import { viCircleRadio } from "./icons/circle-radio.js";
 import { viCircleXmark } from "./icons/circle-xmark.js";
 import { viCity } from "./icons/city.js";
 import { viClockPause } from "./icons/clock-pause.js";
@@ -127,6 +131,7 @@ import { viEllipsisV } from "./icons/ellipsis-v.js";
 import { viEnvelope } from "./icons/envelope.js";
 import { viEthernet } from "./icons/ethernet.js";
 import { viEuro } from "./icons/euro.js";
+import { viExpandRectangle } from "./icons/expand-rectangle.js";
 import { viExpand } from "./icons/expand.js";
 import { viExport } from "./icons/export.js";
 import { viEyeSlash } from "./icons/eye-slash.js";
@@ -228,6 +233,7 @@ import { viMicrophone } from "./icons/microphone.js";
 import { viMin } from "./icons/min.js";
 import { viMoon } from "./icons/moon.js";
 import { viMoped } from "./icons/moped.js";
+import { viMusicList } from "./icons/music-list.js";
 import { viMusicPause } from "./icons/music-pause.js";
 import { viMusic } from "./icons/music.js";
 import { viNetwork } from "./icons/network.js";
@@ -256,12 +262,16 @@ import { viPersonLock } from "./icons/person-lock.js";
 import { viPersonPlus } from "./icons/person-plus.js";
 import { viPersonXmark } from "./icons/person-xmark.js";
 import { viPerson } from "./icons/person.js";
+import { viPhoneArrowBounceLeft } from "./icons/phone-arrow-bounce-left.js";
+import { viPhoneArrowBounceRight } from "./icons/phone-arrow-bounce-right.js";
 import { viPhoneArrowDownLeftProhibited } from "./icons/phone-arrow-down-left-prohibited.js";
 import { viPhoneArrowDownLeft } from "./icons/phone-arrow-down-left.js";
+import { viPhoneArrowRight } from "./icons/phone-arrow-right.js";
 import { viPhoneArrowUpRightProhibited } from "./icons/phone-arrow-up-right-prohibited.js";
 import { viPhoneArrowUpRight } from "./icons/phone-arrow-up-right.js";
 import { viPhoneClock } from "./icons/phone-clock.js";
 import { viPhoneGear } from "./icons/phone-gear.js";
+import { viPhoneHangup } from "./icons/phone-hangup.js";
 import { viPhoneList } from "./icons/phone-list.js";
 import { viPhoneOffice } from "./icons/phone-office.js";
 import { viPhoneVolume } from "./icons/phone-volume.js";
@@ -285,6 +295,7 @@ import { viRectangleP } from "./icons/rectangle-p.js";
 import { viRedo } from "./icons/redo.js";
 import { viRepeatOnce } from "./icons/repeat-once.js";
 import { viRepeat } from "./icons/repeat.js";
+import { viRobot } from "./icons/robot.js";
 import { viSafari } from "./icons/safari.js";
 import { viServer } from "./icons/server.js";
 import { viShare } from "./icons/share.js";
@@ -407,6 +418,7 @@ export const valkyrieSet = [
   viArrowRightToLine,
   viArrowRight,
   viArrowRotateRight,
+  viArrowSplitUpAndRight,
   viArrowUpRightFromSquare,
   viArrowUpShortWide,
   viArrowUpToCloud,
@@ -418,9 +430,11 @@ export const valkyrieSet = [
   viArrowsUpRightAndDownLeftToCenter,
   viAsterisk,
   viAt,
+  viBackspace,
   viBackward,
   viBarsUneven,
   viBars,
+  viBellRing,
   viBell,
   viBlf,
   viBold,
@@ -459,6 +473,7 @@ export const valkyrieSet = [
   viCirclePerson,
   viCirclePlus,
   viCircleQuestion,
+  viCircleRadio,
   viCircleXmark,
   viCity,
   viClockPause,
@@ -496,6 +511,7 @@ export const valkyrieSet = [
   viEnvelope,
   viEthernet,
   viEuro,
+  viExpandRectangle,
   viExpand,
   viExport,
   viEyeSlash,
@@ -597,6 +613,7 @@ export const valkyrieSet = [
   viMin,
   viMoon,
   viMoped,
+  viMusicList,
   viMusicPause,
   viMusic,
   viNetwork,
@@ -625,12 +642,16 @@ export const valkyrieSet = [
   viPersonPlus,
   viPersonXmark,
   viPerson,
+  viPhoneArrowBounceLeft,
+  viPhoneArrowBounceRight,
   viPhoneArrowDownLeftProhibited,
   viPhoneArrowDownLeft,
+  viPhoneArrowRight,
   viPhoneArrowUpRightProhibited,
   viPhoneArrowUpRight,
   viPhoneClock,
   viPhoneGear,
+  viPhoneHangup,
   viPhoneList,
   viPhoneOffice,
   viPhoneVolume,
@@ -654,6 +675,7 @@ export const valkyrieSet = [
   viRedo,
   viRepeatOnce,
   viRepeat,
+  viRobot,
   viSafari,
   viServer,
   viShare,
