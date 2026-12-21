@@ -28,6 +28,10 @@ export default function Changelog() {
           "Fixes the `translate` icon containing an ID that could clash with other elements on the page.",
           "Valkyrie will no longer demand you use Node.js 24 and pnpm when installing it in your project.",
         ]}
+        docs={[
+          "Adds an Accessibility page explaining how icons are hidden from screen readers and how to label them.",
+          "The Installation page now explains how to override Valkyrie's styling and how to use it with Tailwind CSS.",
+        ]}
       />
       <Release
         name="Valkyrie 1.0.1"

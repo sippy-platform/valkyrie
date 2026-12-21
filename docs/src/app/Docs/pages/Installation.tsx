@@ -13,6 +13,27 @@ export default function PageInstallation() {
       <p>
         Now you can use the <Code>Valkyrie</Code> component wherever you like.
       </p>
+      <h3 className="font-display text-2xl font-medium">Overriding the styling</h3>
+      <p>
+        All of Valkyrie's styling lives in the <Code>valkyrie</Code> cascade layer. Any CSS of your own that isn't in a
+        layer always wins over it, no matter how specific the selector is, so you never need <Code>!important</Code> to
+        restyle an icon.
+      </p>
+      <p>
+        If your project uses cascade layers itself, decide where Valkyrie goes by declaring the order of your layers
+        before any imports. Layers that are declared later win over earlier ones.
+      </p>
+      <h4 className="font-display text-xl font-medium">Tailwind CSS</h4>
+      <p>
+        Tailwind CSS puts its styling in layers as well. Place Valkyrie between Tailwind's base styles and its
+        utilities, so utility classes like <Code>size-6</Code> or <Code>align-middle</Code> can restyle your icons.
+      </p>
+      <Codeblock>
+        {`@layer theme, base, valkyrie, components, utilities;
+
+@import 'tailwindcss';
+@import '@sippy-platform/valkyrie/valkyrie.css';`}
+      </Codeblock>
     </div>
   );
 }
