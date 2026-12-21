@@ -4,6 +4,16 @@ export default function Changelog() {
   return (
     <div className="flex flex-col gap-4">
       <Release
+        name="Valkyrie 1.1"
+        version="1.1.0"
+        date="21 December 2026"
+        added={["Adds support for prefers-reduced-motion."]}
+        fixed={[
+          "Fixes a bug where Valkyrie would crash if you passed children to it.",
+          "Fixes a bug where webpack would ignore the CSS file.",
+        ]}
+      />
+      <Release
         name="Valkyrie 1.0.1"
         version="1.0.1"
         date="7 July 2026"
@@ -11,7 +21,7 @@ export default function Changelog() {
         fixed={["Fixes an error that prevented the documentation from publishing."]}
       />
       <Release
-        name="Valkyrie 1.0.0"
+        name="Valkyrie 1.0"
         version="1.0.0"
         date="7 July 2026"
         added={[
