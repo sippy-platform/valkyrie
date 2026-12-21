@@ -36,7 +36,7 @@ export default function Playground({ config }: IPlaygroundProps) {
   // Get the icon name
   function getIconName(icon: string): string {
     return `vi${icon
-      .split("_")
+      .split("-")
       .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
       .join("")}`;
   }

@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viSpinner: {
+  name: "spinner";
+  paths: IValkyriePath[];
+} = {
+  name: "spinner",
+  paths: [
+    {
+      d: "M9.5 1.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m0 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m-8-5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M16 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0M4.464 4.464a1.5 1.5 0 1 0-2.12-2.12 1.5 1.5 0 0 0 2.12 2.12m9.193 7.072a1.5 1.5 0 1 1-2.122 2.12 1.5 1.5 0 0 1 2.122-2.12m-9.193 2.121a1.5 1.5 0 1 0-2.121-2.121 1.5 1.5 0 0 0 2.121 2.12",
+    },
+  ],
+};

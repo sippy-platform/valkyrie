@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viStrikethrough: {
+  name: "strikethrough";
+  paths: IValkyriePath[];
+} = {
+  name: "strikethrough",
+  paths: [
+    {
+      d: "M3 4.75A3.75 3.75 0 0 1 6.75 1h4.5a.75.75 0 0 1 0 1.5h-4.5a2.25 2.25 0 0 0-2.016 3.25h-1.6a3.8 3.8 0 0 1-.134-1m12.25 2.5a.75.75 0 0 1 0 1.5h-2.692A4 4 0 0 1 9.25 15h-5.5a.75.75 0 0 1 0-1.5h5.5a2.5 2.5 0 0 0 1.091-4.75H.75a.75.75 0 0 1 0-1.5z",
+    },
+  ],
+};

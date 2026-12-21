@@ -24,6 +24,9 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  optimizeDeps: {
+    include: ["@sippy-platform/valkyrie"],
+  },
   base: "/valkyrie/",
   envPrefix: "VALKYRIE_",
 });

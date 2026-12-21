@@ -1,24 +1,18 @@
 {
   "compilerOptions": {
-    "outDir": "dist/esm",
     "module": "esnext",
+    "moduleResolution": "bundler",
     "target": "es2021",
     "lib": ["es2021", "DOM"],
     "jsx": "react-jsx",
     "declaration": true,
-    "moduleResolution": "node",
+    "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "esModuleInterop": true,
     "noImplicitReturns": true,
-    "noImplicitThis": true,
-    "noImplicitAny": true,
-    "strictNullChecks": true,
-    "allowSyntheticDefaultImports": true,
     "isolatedModules": true,
-    "skipLibCheck": true,
-    "ignoreDeprecations": "6.0"
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true
   },
-  "include": ["src"],
-  "exclude": ["node_modules"]
+  "include": ["src"]
 }

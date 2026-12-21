@@ -4,6 +4,45 @@ export default function Changelog() {
   return (
     <div className="flex flex-col gap-4">
       <Release
+        name="Valkyrie 2.0 RC 1"
+        version="2.0.0-rc.1"
+        date="21 December 2026"
+        renamedIcons={[{ old: "bel", new: "bell" }]}
+        added={[
+          "Adds support for `prefers-reduced-motion`.",
+          "The `Valkyrie` component now supports `ref`, which is passed on to its `span` element.",
+          "The SVG files can now be imported directly from `@sippy-platform/valkyrie/icons/*.svg`.",
+          "Every icon can now be imported from its own path, for example `@sippy-platform/valkyrie/icons/xmark`.",
+          "Icons are now hidden from screen readers by default. Pass `aria-label` or `title` to give an icon an accessible name instead.",
+        ]}
+        changed={[
+          "`rotate`, `flip`, and the animations can now be combined.",
+          "Animation names are now prefixed with `vi-`, for example `vi-spin-animation`, so they no longer clash with your own CSS.",
+          "The SVG of an icon no longer has the `vi` class.",
+          "CSS transitions are no longer inherited from the parent element.",
+          "React 16.14 or newer is now explicitly required.",
+          "All CSS now lives in the `valkyrie` cascade layer, so your own CSS overrides it without needing a more specific selector.",
+          "The `Valkyrie` component now renders the icon's SVG itself instead of injecting it as HTML.",
+          "The `name` of an icon now matches its file name, for example `arrow-up` instead of `arrow_up`.",
+        ]}
+        removed={[
+          "`valkyrieSet` is no longer exported from the main entry. Import it from `@sippy-platform/valkyrie/set` instead.",
+          "Icons no longer have a `data` property with their SVG as a string. They now have `paths`, a list of the paths that make up the icon. To use an icon outside React, import its SVG file from `@sippy-platform/valkyrie/icons/*.svg`.",
+          "Valkyrie is now only published as an ES module.",
+        ]}
+        fixed={[
+          "Fixes a bug where Valkyrie would crash if you passed `children` to it.",
+          "Fixes a bug where webpack would ignore the CSS file.",
+          "Fixes the icon moving out of its box when its `line-height` was changed.",
+          "Fixes the `translate` icon containing an ID that could clash with other elements on the page.",
+          "Valkyrie will no longer demand you use Node.js 24 and pnpm when installing it in your project.",
+        ]}
+        docs={[
+          "Adds an Accessibility page explaining how icons are hidden from screen readers and how to label them.",
+          "The Installation page now explains how to override Valkyrie's styling and how to use it with Tailwind CSS.",
+        ]}
+      />
+      <Release
         name="Valkyrie 1.0.1"
         version="1.0.1"
         date="7 July 2026"
@@ -11,7 +50,7 @@ export default function Changelog() {
         fixed={["Fixes an error that prevented the documentation from publishing."]}
       />
       <Release
-        name="Valkyrie 1.0.0"
+        name="Valkyrie 1.0"
         version="1.0.0"
         date="7 July 2026"
         added={[

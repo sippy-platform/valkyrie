@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viArrowRotateRight: {
+  name: "arrow-rotate-right";
+  paths: IValkyriePath[];
+} = {
+  name: "arrow-rotate-right",
+  paths: [
+    {
+      d: "M8.125 2a6.125 6.125 0 1 0 3.77 10.953c.326-.255.799-.26 1.091.033.293.293.295.771-.025 1.034A7.625 7.625 0 1 1 14.5 3.94V2.25a.75.75 0 0 1 1.5 0v4a.75.75 0 0 1-.75.75h-4a.75.75 0 0 1 0-1.5h2.41A6.13 6.13 0 0 0 8.126 2",
+    },
+  ],
+};

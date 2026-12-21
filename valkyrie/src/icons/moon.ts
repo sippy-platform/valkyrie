@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viMoon: {
+  name: "moon";
+  paths: IValkyriePath[];
+} = {
+  name: "moon",
+  paths: [
+    {
+      d: "M11.337.727A8 8 0 0 0 8 0a8 8 0 1 0 7.139 11.614l.01-.02q.165-.325.3-.67c.197-.503-.623-.88-1.083-.595a5 5 0 0 1-.36.2l-.02.01A4.5 4.5 0 1 1 12 2c.372.001.64-.528.327-.73a8 8 0 0 0-.99-.542m1.396 11.729A6.5 6.5 0 1 1 8.636 1.53a6 6 0 0 0 4.097 10.925",
+    },
+  ],
+};

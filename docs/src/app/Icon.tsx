@@ -104,6 +104,8 @@ export default function Icon() {
             <h3 className="font-display text-2xl font-medium">Usage</h3>
             <Codeblock>
               {`import Valkyrie, { ${reactImport} } from "@sippy-platform/valkyrie";
+// or
+import { ${reactImport} } from "@sippy-platform/valkyrie/icons/${slug}";
 
 <Valkyrie icon={${reactImport}} />`}
             </Codeblock>

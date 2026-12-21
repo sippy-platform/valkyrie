@@ -2,7 +2,7 @@ import {
   viAlignCenter,
   viArrowUp,
   viAsterisk,
-  viBel,
+  viBell,
   viBold,
   viBook,
   viBurgerGlass,
@@ -48,7 +48,7 @@ const categories = [
   {
     slug: "alerts",
     title: "Alerts",
-    icon: viBel,
+    icon: viBell,
   },
   {
     slug: "arrows",
