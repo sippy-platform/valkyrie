@@ -1,7 +1,5 @@
 #!/usr/bin/env node
 
-"use strict";
-
 import { promises as fs } from "fs";
 import { join, basename, extname, dirname } from "path";
 import picocolors from "picocolors";
