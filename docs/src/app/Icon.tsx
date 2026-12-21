@@ -212,7 +212,7 @@ import { ${reactImport} } from "@sippy-platform/valkyrie/icons/${slug}";
               <h3 className="font-display text-2xl font-medium">
                 More icons in{" "}
                 <NavLink
-                  to={`/icons?${createSearchParams({ category: firstCategory })}`}
+                  to={`/icons?${createSearchParams({ categories: firstCategory })}`}
                   className="text-blue-600 decoration-blue-600 underline-offset-2 hover:underline hover:decoration-2"
                 >
                   {firstCategory}
