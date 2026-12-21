@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viMicrophone: {
-  name: "microphone";
-  paths: IValkyriePath[];
+  readonly name: "microphone";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "microphone",
   paths: [

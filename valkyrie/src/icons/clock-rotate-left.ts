@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viClockRotateLeft: {
-  name: "clock-rotate-left";
-  paths: IValkyriePath[];
+  readonly name: "clock-rotate-left";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "clock-rotate-left",
   paths: [

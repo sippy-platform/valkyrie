@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSimCard: {
-  name: "sim-card";
-  paths: IValkyriePath[];
+  readonly name: "sim-card";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "sim-card",
   paths: [

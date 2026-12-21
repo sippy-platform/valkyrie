@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFilterXmark: {
-  name: "filter-xmark";
-  paths: IValkyriePath[];
+  readonly name: "filter-xmark";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "filter-xmark",
   paths: [

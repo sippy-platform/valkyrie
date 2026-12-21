@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viTableCellMerge: {
-  name: "table-cell-merge";
-  paths: IValkyriePath[];
+  readonly name: "table-cell-merge";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "table-cell-merge",
   paths: [

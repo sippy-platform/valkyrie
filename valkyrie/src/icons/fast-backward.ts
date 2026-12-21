@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFastBackward: {
-  name: "fast-backward";
-  paths: IValkyriePath[];
+  readonly name: "fast-backward";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "fast-backward",
   paths: [

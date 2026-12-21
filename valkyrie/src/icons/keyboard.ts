@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viKeyboard: {
-  name: "keyboard";
-  paths: IValkyriePath[];
+  readonly name: "keyboard";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "keyboard",
   paths: [

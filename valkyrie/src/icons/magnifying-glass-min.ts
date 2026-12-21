@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viMagnifyingGlassMin: {
-  name: "magnifying-glass-min";
-  paths: IValkyriePath[];
+  readonly name: "magnifying-glass-min";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "magnifying-glass-min",
   paths: [

@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFileExcel: {
-  name: "file-excel";
-  paths: IValkyriePath[];
+  readonly name: "file-excel";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "file-excel",
   paths: [

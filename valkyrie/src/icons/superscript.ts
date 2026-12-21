@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSuperscript: {
-  name: "superscript";
-  paths: IValkyriePath[];
+  readonly name: "superscript";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "superscript",
   paths: [

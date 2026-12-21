@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viGooglePlay: {
-  name: "google-play";
-  paths: IValkyriePath[];
+  readonly name: "google-play";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "google-play",
   paths: [

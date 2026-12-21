@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viTriangleExclamation: {
-  name: "triangle-exclamation";
-  paths: IValkyriePath[];
+  readonly name: "triangle-exclamation";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "triangle-exclamation",
   paths: [

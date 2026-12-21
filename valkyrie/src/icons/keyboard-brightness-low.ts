@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viKeyboardBrightnessLow: {
-  name: "keyboard-brightness-low";
-  paths: IValkyriePath[];
+  readonly name: "keyboard-brightness-low";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "keyboard-brightness-low",
   paths: [

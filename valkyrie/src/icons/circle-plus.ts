@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCirclePlus: {
-  name: "circle-plus";
-  paths: IValkyriePath[];
+  readonly name: "circle-plus";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "circle-plus",
   paths: [

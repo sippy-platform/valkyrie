@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viBarsUneven: {
-  name: "bars-uneven";
-  paths: IValkyriePath[];
+  readonly name: "bars-uneven";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "bars-uneven",
   paths: [

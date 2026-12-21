@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFolderMin: {
-  name: "folder-min";
-  paths: IValkyriePath[];
+  readonly name: "folder-min";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "folder-min",
   paths: [

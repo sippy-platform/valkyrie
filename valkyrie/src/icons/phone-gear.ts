@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viPhoneGear: {
-  name: "phone-gear";
-  paths: IValkyriePath[];
+  readonly name: "phone-gear";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "phone-gear",
   paths: [

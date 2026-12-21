@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viAppleAppStore: {
-  name: "apple-app-store";
-  paths: IValkyriePath[];
+  readonly name: "apple-app-store";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "apple-app-store",
   paths: [

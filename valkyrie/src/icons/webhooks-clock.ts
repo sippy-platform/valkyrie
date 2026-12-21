@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viWebhooksClock: {
-  name: "webhooks-clock";
-  paths: IValkyriePath[];
+  readonly name: "webhooks-clock";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "webhooks-clock",
   paths: [

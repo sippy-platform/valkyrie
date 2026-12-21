@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viUndo: {
-  name: "undo";
-  paths: IValkyriePath[];
+  readonly name: "undo";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "undo",
   paths: [

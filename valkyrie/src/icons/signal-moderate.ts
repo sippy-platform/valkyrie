@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSignalModerate: {
-  name: "signal-moderate";
-  paths: IValkyriePath[];
+  readonly name: "signal-moderate";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "signal-moderate",
   paths: [

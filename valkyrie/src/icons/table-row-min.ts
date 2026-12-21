@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viTableRowMin: {
-  name: "table-row-min";
-  paths: IValkyriePath[];
+  readonly name: "table-row-min";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "table-row-min",
   paths: [

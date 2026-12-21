@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFacebookMessenger: {
-  name: "facebook-messenger";
-  paths: IValkyriePath[];
+  readonly name: "facebook-messenger";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "facebook-messenger",
   paths: [

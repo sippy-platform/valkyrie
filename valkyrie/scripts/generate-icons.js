@@ -93,8 +93,8 @@ async function main() {
       writeModule(join(iconModulesDir, `${slug}.ts`), [
         'import type { IValkyriePath } from "../types.js";',
         `export const ${constName}: {`,
-        `  name: "${name}";`,
-        `  paths: IValkyriePath[];`,
+        `  readonly name: "${name}";`,
+        `  readonly paths: readonly IValkyriePath[];`,
         `} = {`,
         `  name: "${name}",`,
         `  paths: ${JSON.stringify(paths)},`,
@@ -104,17 +104,21 @@ async function main() {
   );
 
   await writeModule(join(srcDir, "types.ts"), [
+    "/** One path of an icon, drawn on a 16 by 16 canvas */",
     "export interface IValkyriePath {",
-    "  d: string;",
-    '  fillRule?: "evenodd";',
+    "  readonly d: string;",
+    '  readonly fillRule?: "evenodd";',
     "}",
-    "export type Valkyrie =",
+    "/** The name of every Valkyrie icon, which is also its file name */",
+    "export type IValkyrieName =",
     ...icons.map(({ name }, index) => `  | "${name}"${index === icons.length - 1 ? ";" : ""}`),
-    "export interface IValkyrie {",
-    "  name: Valkyrie;",
-    "  paths: IValkyriePath[];",
+    "/** An icon, as passed to the `icon` prop of the Valkyrie component */",
+    "export interface IValkyrieIcon {",
+    "  readonly name: IValkyrieName;",
+    "  readonly paths: readonly IValkyriePath[];",
     "}",
-    'export type IValkyrieNameSubset<T extends Readonly<IValkyrie[]>> = T[number]["name"];',
+    "/** The names of the icons in a list of icons, for example `IValkyrieNameSubset<typeof myIcons>` */",
+    'export type IValkyrieNameSubset<T extends readonly IValkyrieIcon[]> = T[number]["name"];',
   ]);
 
   await writeModule(join(srcDir, "ValkyrieIcons.ts"), [
@@ -127,7 +131,7 @@ async function main() {
     "/** Every Valkyrie icon, for icon pickers and overviews. Importing it bundles all icons. */",
     "export const valkyrieSet = [",
     ...icons.map(({ constName }) => `  ${constName},`),
-    "];",
+    "] as const;",
   ]);
 
   console.log(picocolors.green("Success, %s icon modules written to %s"), icons.length, "src/icons");

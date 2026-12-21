@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viArrowsRotateRight: {
-  name: "arrows-rotate-right";
-  paths: IValkyriePath[];
+  readonly name: "arrows-rotate-right";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "arrows-rotate-right",
   paths: [

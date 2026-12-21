@@ -1,11 +1,11 @@
 import { useCallback, useMemo } from "react";
 
-import { type IValkyrie } from "@sippy-platform/valkyrie";
+import { type IValkyrieIcon } from "@sippy-platform/valkyrie";
 
 interface ISeachResults {
   categories: string[];
   component: string;
-  icon: IValkyrie;
+  icon: IValkyrieIcon;
   slug: string;
   tags: string[];
   _score: number;
@@ -16,29 +16,28 @@ export default function useSearch(
     | {
         categories: string[];
         component: string;
-        icon: IValkyrie;
+        icon: IValkyrieIcon;
         slug: string;
         tags: string[];
       }[]
     | undefined,
   needle: string,
 ) {
+  // Higher is better: an exact match outranks a prefix match, which outranks a match anywhere in the string
   const scoreIcon = useCallback((value: string, query: string) => {
     const searchable = value.toString().toLowerCase().trim();
 
-    // Check if the string is an exact match to this partial search query
     if (searchable === query) {
-      return 1;
+      return 100;
     }
 
-    // Bonus points if the string starts with the search
     if (searchable.startsWith(query)) {
-      return 2 + query.length;
+      return 10;
     }
 
-    // Check if the search is included in the item's string, only count if, not how often
+    // Only count if the search is included, not how often
     if (searchable.includes(query)) {
-      return 4 + query.length;
+      return 1;
     }
 
     return 0;
@@ -72,7 +71,8 @@ export default function useSearch(
       }
     });
 
-    return results.sort((a, b) => (a._score < b._score ? -1 : 1));
+    // Best match first; equal scores keep a stable, alphabetical order
+    return results.sort((a, b) => b._score - a._score || a.slug.localeCompare(b.slug));
   }, [iconLibrary, needle, scoreIcon]);
 
   return { result, needle };

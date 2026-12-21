@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viRecordStop: {
-  name: "record-stop";
-  paths: IValkyriePath[];
+  readonly name: "record-stop";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "record-stop",
   paths: [
