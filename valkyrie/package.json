@@ -50,8 +50,8 @@
     "format:fix": "oxfmt",
     "icons": "pnpm icons:clean && pnpm icons:ts",
     "icons:clean": "svgo -f ./icons -o ./icons",
-    "icons:ts": "svg-to-ts-constants",
-    "lib": "node scripts/generate-library.js",
+    "icons:ts": "node scripts/generate-icons.js",
+    "lib": "node scripts/generate-library.js && pnpm --filter valkyrie-docs exec oxfmt src/data/icons.ts",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "pages": "node scripts/generate-pages.js --verbose",
@@ -64,7 +64,6 @@
     "oxlint": "catalog:",
     "picocolors": "1.1.1",
     "react": "catalog:",
-    "svg-to-ts": "12.0.0",
     "svgo": "^4.1.0",
     "tsdown": "^0.23.11",
     "typescript": "catalog:"
