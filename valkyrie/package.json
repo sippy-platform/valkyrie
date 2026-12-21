@@ -60,7 +60,7 @@
     "svg-to-ts": "12.0.0",
     "svgo": "^4.1.0",
     "tsup": "^9.0.0",
-    "typescript": "catalog:"
+    "typescript": "catalog:typescript6"
   },
   "peerDependencies": {
     "react": ">=16.14.0"
