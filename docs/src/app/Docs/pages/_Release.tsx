@@ -8,7 +8,7 @@ import Amicon, {
   viPen,
   viPlus,
   viTrashCan,
-  type IValkyrie,
+  type IValkyrieIcon,
 } from "@sippy-platform/valkyrie";
 
 import icons from "@/data/icons";
@@ -19,7 +19,7 @@ import { type ILibraryIcon } from "@/types";
 // Types
 type ChangeSectionProps = {
   title: string;
-  icon: IValkyrie;
+  icon: IValkyrieIcon;
   items: string[];
 };
 

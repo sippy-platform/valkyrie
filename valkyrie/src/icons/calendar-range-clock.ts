@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viCalendarRangeClock: {
+  readonly name: "calendar-range-clock";
+  readonly paths: readonly IValkyriePath[];
+} = {
+  name: "calendar-range-clock",
+  paths: [
+    {
+      d: "M12.5 8.75a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7M13.25 1c.966 0 1.75.784 1.75 1.75v5.758a4.5 4.5 0 0 0-1.5-.646V5.5h-11v7.75c0 .138.112.25.25.25h5.427c.159.55.42 1.058.761 1.5H2.75A1.75 1.75 0 0 1 1 13.25V2.75C1 1.784 1.784 1 2.75 1zm-.75 8.75a.5.5 0 0 0-.5.5v2a.5.5 0 0 0 .146.354l1 1a.5.5 0 1 0 .707-.707L13 12.043V10.25a.5.5 0 0 0-.5-.5m-3.902.259A4.5 4.5 0 0 0 8.007 12H4.5a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h4q.05 0 .098.009M11.5 7a.5.5 0 0 1 .5.5v.278A4.48 4.48 0 0 0 9.39 9H7.5a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5zM2.75 2.5a.25.25 0 0 0-.25.25V4h11V2.75a.25.25 0 0 0-.25-.25z",
+    },
+  ],
+};

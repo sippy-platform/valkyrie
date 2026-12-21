@@ -1,0 +1,16 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viSignalSlash: {
+  readonly name: "signal-slash";
+  readonly paths: readonly IValkyriePath[];
+} = {
+  name: "signal-slash",
+  paths: [
+    {
+      d: "M1.28.22A.75.75 0 1 0 .22 1.28l7.03 7.03v5.94a.75.75 0 0 0 1.5 0V9.81l1.75 1.75v2.69a.75.75 0 0 0 1.5 0v-1.19l2.72 2.72a.75.75 0 1 0 1.06-1.06zM13.5 10.44l1.5 1.5V1.75a.75.75 0 0 0-1.5 0zm-3-3 1.5 1.5V4.75a.75.75 0 0 0-1.5 0z",
+    },
+    {
+      d: "M4.75 10a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5a.75.75 0 0 1 .75-.75m-3 3a.75.75 0 0 1 .75.75v.5a.75.75 0 0 1-1.5 0v-.5a.75.75 0 0 1 .75-.75",
+    },
+  ],
+};

@@ -1,0 +1,16 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viPager: {
+  readonly name: "pager";
+  readonly paths: readonly IValkyriePath[];
+} = {
+  name: "pager",
+  paths: [
+    {
+      d: "M3 9h10a.5.5 0 0 0 .5-.5V5a.5.5 0 0 0-.5-.5H3a.5.5 0 0 0-.5.5v3.5A.5.5 0 0 0 3 9m9-1.5H4V6h8zM3.25 10a.75.75 0 0 0 0 1.5h.5a.75.75 0 0 0 0-1.5zm2.25.75a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1-.75-.75m6.25-.75a.75.75 0 0 0 0 1.5h1a.75.75 0 0 0 0-1.5z",
+    },
+    {
+      d: "M2 2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm12 1.5a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5H2a.5.5 0 0 1-.5-.5V4a.5.5 0 0 1 .5-.5z",
+    },
+  ],
+};

@@ -1,0 +1,16 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viArrowLeftFromBracket: {
+  readonly name: "arrow-left-from-bracket";
+  readonly paths: readonly IValkyriePath[];
+} = {
+  name: "arrow-left-from-bracket",
+  paths: [
+    {
+      d: "M10.75 1a.75.75 0 0 0 0 1.5h2.5c.69 0 1.25.56 1.25 1.25v8.5c0 .69-.56 1.25-1.25 1.25h-2.5a.75.75 0 0 0 0 1.5h2.5A2.75 2.75 0 0 0 16 12.25v-8.5A2.75 2.75 0 0 0 13.25 1z",
+    },
+    {
+      d: "M5.53 4.28a.75.75 0 0 0-1.06-1.06L.22 7.47a.75.75 0 0 0 0 1.06l4.25 4.25a.75.75 0 0 0 1.06-1.06L2.56 8.75h7.69a.75.75 0 0 0 0-1.5H2.56z",
+    },
+  ],
+};

@@ -9,7 +9,7 @@ export function Pagination(props: PaginationProps) {
   const { items } = usePagination(props);
 
   return (
-    <div className="flex items-center justify-center gap-1">
+    <nav aria-label="Pagination" className="flex flex-wrap items-center justify-center gap-1">
       {items.map(({ page, selected, type, disabled, ...props }, key) => {
         switch (type) {
           case "page":
@@ -20,6 +20,8 @@ export function Pagination(props: PaginationProps) {
                 variant={selected ? "primary" : "secondary"}
                 plain={!selected}
                 disabled={disabled}
+                aria-label={`Page ${page}`}
+                aria-current={selected ? "page" : undefined}
                 {...props}
                 key={key}
               >
@@ -41,22 +43,14 @@ export function Pagination(props: PaginationProps) {
           case "start-ellipsis":
           case "end-ellipsis":
             return (
-              <Button
-                size="sm"
-                icon
-                variant={selected ? "primary" : "secondary"}
-                plain={!selected}
-                disabled={disabled}
-                {...props}
-                key={key}
-              >
+              <span key={key} aria-hidden className="flex size-7.5 items-center justify-center text-zinc-500">
                 <Valkyrie icon={viEllipsisH} />
-              </Button>
+              </span>
             );
         }
 
         return <Separator orientation="vertical" className="w-px bg-zinc-300" key={key} />;
       })}
-    </div>
+    </nav>
   );
 }

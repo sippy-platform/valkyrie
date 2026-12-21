@@ -21,12 +21,12 @@ export default function PageRotate() {
       {
         name: "--vi-transition-duration",
         default: "0.2s",
-        description: "Time for a full play through of the animation.",
+        description: "How long the transition to a new rotation takes.",
       },
       {
-        name: "--vi-animation-timing-function",
+        name: "--vi-transition-timing-function",
         default: "ease-in-out",
-        description: "The timing function used for the animation.",
+        description: "The timing function used for the transition to a new rotation.",
       },
     ],
   };

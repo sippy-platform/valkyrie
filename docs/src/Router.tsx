@@ -1,6 +1,7 @@
 import { createHashRouter, Navigate } from "react-router";
 
 import Docs from "./app/Docs";
+import PageAccessibility from "./app/Docs/pages/Accessibility";
 import PageBeat from "./app/Docs/pages/Beat";
 import PageBounce from "./app/Docs/pages/Bounce";
 import Changelog from "./app/Docs/pages/Changelog";
@@ -33,6 +34,7 @@ export const router = createHashRouter([
         children: [
           { index: true, element: <Navigate to="installation" replace /> },
           { path: "installation", Component: PageInstallation },
+          { path: "accessibility", Component: PageAccessibility },
           { path: "spin", Component: PageSpin },
           { path: "bounce", Component: PageBounce },
           { path: "rotate", Component: PageRotate },

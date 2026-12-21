@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viTableCellMerge: {
+  readonly name: "table-cell-merge";
+  readonly paths: readonly IValkyriePath[];
+} = {
+  name: "table-cell-merge",
+  paths: [
+    {
+      d: "M1 3.75A2.75 2.75 0 0 1 3.75 1h8.5A2.75 2.75 0 0 1 15 3.75v8.5A2.75 2.75 0 0 1 12.25 15h-8.5A2.75 2.75 0 0 1 1 12.25zM3.75 2.5c-.69 0-1.25.56-1.25 1.25V5h4.75V2.5zm5 0V5h4.75V3.75c0-.69-.56-1.25-1.25-1.25zm4.75 4h-11v3h11zm0 4.5H8.75v2.5h3.5c.69 0 1.25-.56 1.25-1.25zm-6.25 2.5V11H2.5v1.25c0 .69.56 1.25 1.25 1.25z",
+    },
+  ],
+};

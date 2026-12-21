@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viCalendar: {
+  readonly name: "calendar";
+  readonly paths: readonly IValkyriePath[];
+} = {
+  name: "calendar",
+  paths: [
+    {
+      d: "M13.25 1c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 15H2.75A1.75 1.75 0 0 1 1 13.25V2.75C1 1.784 1.784 1 2.75 1zM2.5 13.25c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V5.5h-11zM5 10a1 1 0 1 1 0 2 1 1 0 0 1 0-2m3 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2M5 7a1 1 0 1 1 0 2 1 1 0 0 1 0-2m3 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2m3 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2M2.75 2.5a.25.25 0 0 0-.25.25V4h11V2.75a.25.25 0 0 0-.25-.25z",
+    },
+  ],
+};
