@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viDisplay: {
+  name: "display";
+  paths: IValkyriePath[];
+} = {
+  name: "display",
+  paths: [
+    {
+      d: "M0 2.75A2.75 2.75 0 0 1 2.75 0h10.5A2.75 2.75 0 0 1 16 2.75v7.5A2.75 2.75 0 0 1 13.25 13h-4.5v1.5h2.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1 0-1.5h2.5V13h-4.5A2.75 2.75 0 0 1 0 10.25zM2.75 1.5c-.69 0-1.25.56-1.25 1.25v7.5c0 .69.56 1.25 1.25 1.25h10.5c.69 0 1.25-.56 1.25-1.25v-7.5c0-.69-.56-1.25-1.25-1.25z",
+    },
+  ],
+};

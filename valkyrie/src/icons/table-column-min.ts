@@ -1,0 +1,14 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viTableColumnMin: {
+  name: "table_column_min";
+  paths: IValkyriePath[];
+} = {
+  name: "table_column_min",
+  paths: [
+    {
+      d: "M6 12.25c0 .69.56 1.25 1.25 1.25h.862c.123.544.345 1.05.646 1.5H7.25a2.75 2.75 0 0 1-2.75-2.75v-8.5A2.75 2.75 0 0 1 7.25 1h1.5a2.75 2.75 0 0 1 2.75 2.75v4.362a4.5 4.5 0 0 0-1.5.646V3.75c0-.69-.56-1.25-1.25-1.25h-1.5C6.56 2.5 6 3.06 6 3.75z",
+    },
+    { d: "M16 12.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m-6 0a.5.5 0 0 0 .5.5h4a.5.5 0 1 0 0-1h-4a.5.5 0 0 0-.5.5" },
+  ],
+};

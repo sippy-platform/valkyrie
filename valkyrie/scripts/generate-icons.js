@@ -1,16 +1,21 @@
 #!/usr/bin/env node
 
-// Generates src/ValkyrieIcons.ts from the (SVGO-optimized) SVG files in icons/.
-// `pnpm icons:ts` formats the output afterwards, so regenerating only changes the lines of icons that changed.
+// Generates the icon modules from the (SVGO-optimized) SVG files in icons/:
+// - src/icons/<name>.ts: one module per icon, published as @sippy-platform/valkyrie/icons/<name>
+// - src/types.ts: the icon types, including the union of all icon names
+// - src/ValkyrieIcons.ts: re-exports every icon for the main entry
+// - src/set.ts: valkyrieSet, published as @sippy-platform/valkyrie/set
+// `pnpm icons:ts` formats the output afterwards, so regenerating only changes the files of icons that changed.
 
-import { readdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import picocolors from "picocolors";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const iconsDir = join(root, "icons");
-const outFile = join(root, "src", "ValkyrieIcons.ts");
+const srcDir = join(root, "src");
+const iconModulesDir = join(srcDir, "icons");
 
 /** "arrow-up" -> "viArrowUp" */
 const toConstName = (slug) =>
@@ -75,27 +80,37 @@ async function main() {
 
       const svg = (await readFile(join(iconsDir, file), "utf8")).trim();
 
-      return { constName: toConstName(slug), name: toIconName(slug), paths: parsePaths(file, svg) };
+      return { slug, constName: toConstName(slug), name: toIconName(slug), paths: parsePaths(file, svg) };
     }),
   );
 
-  const lines = ["// Generated file, run `pnpm icons`"];
+  const header = "// Generated file, run `pnpm icons`";
+  const writeModule = (path, lines) => writeFile(path, `${[header, ...lines].join("\n")}\n`);
 
-  lines.push("export interface IValkyriePath {", "  d: string;", '  fillRule?: "evenodd";', "}");
+  // Start from an empty folder, so icons that were removed or renamed don't leave their module behind
+  await rm(iconModulesDir, { recursive: true, force: true });
+  await mkdir(iconModulesDir);
 
-  for (const { constName, name, paths } of icons) {
-    lines.push(
-      `export const ${constName}: {`,
-      `  name: "${name}";`,
-      `  paths: IValkyriePath[];`,
-      `} = {`,
-      `  name: "${name}",`,
-      `  paths: ${JSON.stringify(paths)},`,
-      `};`,
-    );
-  }
+  await Promise.all(
+    icons.map(({ slug, constName, name, paths }) =>
+      writeModule(join(iconModulesDir, `${slug}.ts`), [
+        'import type { IValkyriePath } from "../types.js";',
+        `export const ${constName}: {`,
+        `  name: "${name}";`,
+        `  paths: IValkyriePath[];`,
+        `} = {`,
+        `  name: "${name}",`,
+        `  paths: ${JSON.stringify(paths)},`,
+        `};`,
+      ]),
+    ),
+  );
 
-  lines.push(
+  await writeModule(join(srcDir, "types.ts"), [
+    "export interface IValkyriePath {",
+    "  d: string;",
+    '  fillRule?: "evenodd";',
+    "}",
     "export type Valkyrie =",
     ...icons.map(({ name }, index) => `  | "${name}"${index === icons.length - 1 ? ";" : ""}`),
     "export interface IValkyrie {",
@@ -103,14 +118,22 @@ async function main() {
     "  paths: IValkyriePath[];",
     "}",
     'export type IValkyrieNameSubset<T extends Readonly<IValkyrie[]>> = T[number]["name"];',
+  ]);
+
+  await writeModule(join(srcDir, "ValkyrieIcons.ts"), [
+    'export type * from "./types.js";',
+    ...icons.map(({ slug, constName }) => `export { ${constName} } from "./icons/${slug}.js";`),
+  ]);
+
+  await writeModule(join(srcDir, "set.ts"), [
+    ...icons.map(({ slug, constName }) => `import { ${constName} } from "./icons/${slug}.js";`),
+    "/** Every Valkyrie icon, for icon pickers and overviews. Importing it bundles all icons. */",
     "export const valkyrieSet = [",
     ...icons.map(({ constName }) => `  ${constName},`),
     "];",
-  );
+  ]);
 
-  await writeFile(outFile, `${lines.join("\n")}\n`);
-
-  console.log(picocolors.green("Success, %s icons written to %s"), icons.length, "src/ValkyrieIcons.ts");
+  console.log(picocolors.green("Success, %s icon modules written to %s"), icons.length, "src/icons");
   console.timeEnd(picocolors.cyan("Icon generation finished"));
 }
 

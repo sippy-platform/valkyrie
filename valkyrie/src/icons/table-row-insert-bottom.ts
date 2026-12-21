@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viTableRowInsertBottom: {
+  name: "table_row_insert_bottom";
+  paths: IValkyriePath[];
+} = {
+  name: "table_row_insert_bottom",
+  paths: [
+    {
+      d: "M5.75 11.25a.75.75 0 0 0 0 1.5h1.5v1.5a.75.75 0 0 0 1.5 0v-1.5h1.5a.75.75 0 0 0 0-1.5h-1.5v-1.5a.75.75 0 0 0-1.5 0v1.5zM12.25 8A2.75 2.75 0 0 0 15 5.25v-1.5A2.75 2.75 0 0 0 12.25 1h-8.5A2.75 2.75 0 0 0 1 3.75v1.5A2.75 2.75 0 0 0 3.75 8zm1.25-2.75c0 .69-.56 1.25-1.25 1.25h-8.5c-.69 0-1.25-.56-1.25-1.25v-1.5c0-.69.56-1.25 1.25-1.25h8.5c.69 0 1.25.56 1.25 1.25z",
+    },
+  ],
+};

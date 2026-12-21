@@ -31,8 +31,16 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
-    "./valkyrie.css": "./dist/valkyrie.css",
+    "./set": {
+      "types": "./dist/set.d.ts",
+      "default": "./dist/set.js"
+    },
     "./icons/*.svg": "./icons/*.svg",
+    "./icons/*": {
+      "types": "./dist/icons/*.d.ts",
+      "default": "./dist/icons/*.js"
+    },
+    "./valkyrie.css": "./dist/valkyrie.css",
     "./package.json": "./package.json"
   },
   "scripts": {
@@ -43,7 +51,7 @@
     "format:fix": "oxfmt",
     "icons": "pnpm icons:clean && pnpm icons:ts",
     "icons:clean": "svgo -f ./icons -o ./icons",
-    "icons:ts": "node scripts/generate-icons.js && oxfmt src/ValkyrieIcons.ts",
+    "icons:ts": "node scripts/generate-icons.js && oxfmt src",
     "lib": "node scripts/generate-library.js && pnpm --filter valkyrie-docs exec oxfmt src/data/icons.ts",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",

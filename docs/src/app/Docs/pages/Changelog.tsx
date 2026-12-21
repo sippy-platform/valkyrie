@@ -11,6 +11,7 @@ export default function Changelog() {
           "Adds support for `prefers-reduced-motion`.",
           "The `Valkyrie` component now supports `ref`, which is passed on to its `span` element.",
           "The SVG files can now be imported directly from `@sippy-platform/valkyrie/icons/*.svg`.",
+          "Every icon can now be imported from its own path, for example `@sippy-platform/valkyrie/icons/xmark`.",
           "Icons are now hidden from screen readers by default. Pass `aria-label` or `title` to give an icon an accessible name instead.",
         ]}
         changed={[
@@ -23,6 +24,7 @@ export default function Changelog() {
           "The `Valkyrie` component now renders the icon's SVG itself instead of injecting it as HTML.",
         ]}
         removed={[
+          "`valkyrieSet` is no longer exported from the main entry. Import it from `@sippy-platform/valkyrie/set` instead.",
           "Icons no longer have a `data` property with their SVG as a string. They now have `paths`, a list of the paths that make up the icon. To use an icon outside React, import its SVG file from `@sippy-platform/valkyrie/icons/*.svg`.",
           "Valkyrie is now only published as an ES module.",
         ]}

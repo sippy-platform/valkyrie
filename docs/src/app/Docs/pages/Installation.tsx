@@ -7,6 +7,18 @@ export default function PageInstallation() {
       <h2 className="font-display text-3xl font-medium">Install Valkyrie</h2>
       <p>Get started with Valkyrie by running the following command in your project.</p>
       <Codeblock>npm install @sippy-platform/valkyrie</Codeblock>
+      <h3 className="font-display text-2xl font-medium">Importing icons</h3>
+      <p>
+        Import the <Code>Valkyrie</Code> component and the icons you need from the main entry. Your bundler only
+        includes the icons you import.
+      </p>
+      <Codeblock>{`import Valkyrie, { viXmark } from "@sippy-platform/valkyrie";`}</Codeblock>
+      <p>Every icon also has its own path. Both paths give you the same icon.</p>
+      <Codeblock>{`import { viXmark } from "@sippy-platform/valkyrie/icons/xmark";`}</Codeblock>
+      <p>
+        If you ever find yourself needing the entire set, import the <Code>valkyrieSet</Code>.
+      </p>
+      <Codeblock>{`import { valkyrieSet } from "@sippy-platform/valkyrie/set";`}</Codeblock>
       <h3 className="font-display text-2xl font-medium">Including the styling</h3>
       <p>Next, import the style for Valkyrie into your project's CSS file.</p>
       <Codeblock>@import '@sippy-platform/valkyrie/valkyrie.css';</Codeblock>

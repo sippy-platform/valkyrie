@@ -1,6 +1,8 @@
 import { type ComponentPropsWithoutRef, type CSSProperties, forwardRef } from "react";
 
-import { type IValkyrie, viCircleQuestion } from "./ValkyrieIcons.js";
+import { viCircleQuestion } from "./icons/circle-question.js";
+
+import type { IValkyrie } from "./types.js";
 
 interface ValkyrieProps {
   icon?: IValkyrie;
