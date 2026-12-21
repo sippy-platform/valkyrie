@@ -4,8 +4,8 @@ export default function Changelog() {
   return (
     <div className="flex flex-col gap-4">
       <Release
-        name="Valkyrie 1.1"
-        version="1.1.0"
+        name="Valkyrie 2.0 RC 1"
+        version="2.0.0-rc.1"
         date="21 December 2026"
         renamedIcons={[{ old: "bel", new: "bell" }]}
         added={[
