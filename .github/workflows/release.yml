@@ -73,11 +73,13 @@ jobs:
           gh release create v${{ needs.build.outputs.version }} \
             --repo ${{ github.repository }} \
             --target "${{ github.event.pull_request.merge_commit_sha }}" \
-            --title "${{ github.event.pull_request.title }}" \
-            --notes "${{ github.event.pull_request.body }}" \
+            --title "$PR_TITLE" \
+            --notes "$PR_BODY" \
             "valkyrie-${{ needs.build.outputs.version }}-icons.zip#Valkyrie icons v${{ needs.build.outputs.version }}"
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
       - name: Publish to npm
         run: npm publish ./valkyrie/sippy-platform-valkyrie-${{ needs.build.outputs.version }}.tgz --access public --provenance --tag latest
 
@@ -101,11 +103,13 @@ jobs:
           gh release create v${{ needs.build.outputs.version }} \
             --repo ${{ github.repository }} \
             --target "${{ github.event.pull_request.merge_commit_sha }}" \
-            --title "${{ github.event.pull_request.title }}" \
-            --notes "${{ github.event.pull_request.body }}" \
+            --title "$PR_TITLE" \
+            --notes "$PR_BODY" \
             --prerelease \
             "valkyrie-${{ needs.build.outputs.version }}-icons.zip#Valkyrie icons v${{ needs.build.outputs.version }}"
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
       - name: Publish to npm (next)
         run: npm publish ./valkyrie/sippy-platform-valkyrie-${{ needs.build.outputs.version }}.tgz --access public --provenance --tag next
