@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viPhoneArrowDownLeft: {
-  name: "phone_arrow_down_left";
+  name: "phone-arrow-down-left";
   paths: IValkyriePath[];
 } = {
-  name: "phone_arrow_down_left",
+  name: "phone-arrow-down-left",
   paths: [
     {
       d: "M15.78 1.28A.75.75 0 0 0 14.72.22L10.5 4.44V2.75a.75.75 0 0 0-1.5 0v3.5c0 .414.336.75.75.75h3.5a.75.75 0 0 0 0-1.5h-1.69z",

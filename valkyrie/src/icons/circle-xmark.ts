@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCircleXmark: {
-  name: "circle_xmark";
+  name: "circle-xmark";
   paths: IValkyriePath[];
 } = {
-  name: "circle_xmark",
+  name: "circle-xmark",
   paths: [
     {
       d: "M5.78 4.72a.75.75 0 0 0-1.06 1.06L6.94 8l-2.22 2.22a.75.75 0 1 0 1.06 1.06L8 9.06l2.22 2.22a.75.75 0 1 0 1.06-1.06L9.06 8l2.22-2.22a.75.75 0 0 0-1.06-1.06L8 6.94z",

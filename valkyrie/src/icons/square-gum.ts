@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSquareGum: {
-  name: "square_gum";
+  name: "square-gum";
   paths: IValkyriePath[];
 } = {
-  name: "square_gum",
+  name: "square-gum",
   paths: [
     {
       d: "M1 3.75A2.75 2.75 0 0 1 3.75 1h8.5A2.75 2.75 0 0 1 15 3.75v5.058a2.75 2.75 0 0 0-1.5-.613V3.75c0-.69-.56-1.25-1.25-1.25h-8.5c-.69 0-1.25.56-1.25 1.25v8.5c0 .69.56 1.25 1.25 1.25h4.465c.077.263.194.519.354.758l.494.742H3.75A2.75 2.75 0 0 1 1 12.25z",

@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viBoxOpenFull: {
-  name: "box_open_full";
+  name: "box-open-full";
   paths: IValkyriePath[];
 } = {
-  name: "box_open_full",
+  name: "box-open-full",
   paths: [
     {
       d: "M7 4c0 .65-.31 1.228-.791 1.593l1.694.363a4 4 0 0 0 .169-.278l.146.253 1.54-.33-.807-1.4 2.598-1.5 1.293 2.239 1.536-.33h.005l-1.785-3.092a1 1 0 0 0-1.366-.366l-2.928 1.69a3.501 3.501 0 0 0-6.753 1.755q.035.005.07.014l1.623.347A2 2 0 1 1 7 4M1.412 5.588 8 7l-1.781 3.117a.5.5 0 0 1-.626.213L.455 8.19a.5.5 0 0 1-.272-.648l.66-1.65a.5.5 0 0 1 .57-.304M8 7l1.781 3.117a.5.5 0 0 0 .626.213l5.138-2.14a.5.5 0 0 0 .272-.648l-.66-1.65a.5.5 0 0 0-.57-.304z",

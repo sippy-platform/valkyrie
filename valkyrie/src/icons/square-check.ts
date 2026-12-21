@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSquareCheck: {
-  name: "square_check";
+  name: "square-check";
   paths: IValkyriePath[];
 } = {
-  name: "square_check",
+  name: "square-check",
   paths: [
     {
       d: "M10.72 5.72a.75.75 0 1 1 1.06 1.06l-4 4a.75.75 0 0 1-1.06 0l-2.5-2.5a.75.75 0 0 1 1.004-1.112l.056.052 1.97 1.97z",

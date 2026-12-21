@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viPhoneVolume: {
-  name: "phone_volume";
+  name: "phone-volume";
   paths: IValkyriePath[];
 } = {
-  name: "phone_volume",
+  name: "phone-volume",
   paths: [
     {
       d: "M9.742 4.057C9.341 3.955 9 3.628 9 3.214s.338-.756.747-.688a4.5 4.5 0 0 1 3.691 3.691c.069.409-.274.747-.688.747s-.74-.34-.843-.742a3 3 0 0 0-2.165-2.165",

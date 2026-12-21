@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viIdCard: {
-  name: "id_card";
+  name: "id-card";
   paths: IValkyriePath[];
 } = {
-  name: "id_card",
+  name: "id-card",
   paths: [
     {
       d: "M7.75 7.75a1.75 1.75 0 1 1-3.5 0 1.75 1.75 0 0 1 3.5 0m1.25-1A.75.75 0 0 1 9.75 6h3a.75.75 0 0 1 0 1.5h-3A.75.75 0 0 1 9 6.75m0 2.5a.75.75 0 0 1 .75-.75h2a.75.75 0 0 1 0 1.5h-2A.75.75 0 0 1 9 9.25",

@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCalendarRangeClock: {
-  name: "calendar_range_clock";
+  name: "calendar-range-clock";
   paths: IValkyriePath[];
 } = {
-  name: "calendar_range_clock",
+  name: "calendar-range-clock",
   paths: [
     {
       d: "M3.75 1A2.75 2.75 0 0 0 1 3.75v8.5A2.75 2.75 0 0 0 3.75 15h5.188a4.5 4.5 0 0 1-.762-1.5H3.75c-.69 0-1.25-.56-1.25-1.25V5.5h11v2.361a4.5 4.5 0 0 1 1.5.647V3.75A2.75 2.75 0 0 0 12.25 1zM2.5 3.75c0-.69.56-1.25 1.25-1.25h8.5c.69 0 1.25.56 1.25 1.25V4h-11z",

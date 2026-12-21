@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viPhoneXmark: {
-  name: "phone_xmark";
+  name: "phone-xmark";
   paths: IValkyriePath[];
 } = {
-  name: "phone_xmark",
+  name: "phone-xmark",
   paths: [
     {
       d: "M14.72 6.78a.75.75 0 1 0 1.06-1.06L13.56 3.5l2.22-2.22A.75.75 0 0 0 14.72.22L12.5 2.44 10.28.22a.75.75 0 1 0-1.06 1.06l2.22 2.22-2.22 2.22a.75.75 0 0 0 1.06 1.06l2.22-2.22z",

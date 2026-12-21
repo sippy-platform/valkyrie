@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viAlignContentCenter: {
-  name: "align_content_center";
+  name: "align-content-center";
   paths: IValkyriePath[];
 } = {
-  name: "align_content_center",
+  name: "align-content-center",
   paths: [
     { d: "M14.25 7.25a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5z" },
     {

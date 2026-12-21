@@ -24,9 +24,6 @@ const toConstName = (slug) =>
     .map((part) => part[0].toUpperCase() + part.slice(1))
     .join("")}`;
 
-/** "arrow-up" -> "arrow_up" */
-const toIconName = (slug) => slug.replaceAll("-", "_");
-
 // Every icon is drawn on the same canvas; the React component renders this <svg> element itself
 const SVG_OPEN = '<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">';
 const SVG_CLOSE = "</svg>";
@@ -80,7 +77,7 @@ async function main() {
 
       const svg = (await readFile(join(iconsDir, file), "utf8")).trim();
 
-      return { slug, constName: toConstName(slug), name: toIconName(slug), paths: parsePaths(file, svg) };
+      return { slug, constName: toConstName(slug), name: slug, paths: parsePaths(file, svg) };
     }),
   );
 

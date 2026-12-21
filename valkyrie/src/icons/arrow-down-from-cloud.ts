@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viArrowDownFromCloud: {
-  name: "arrow_down_from_cloud";
+  name: "arrow-down-from-cloud";
   paths: IValkyriePath[];
 } = {
-  name: "arrow_down_from_cloud",
+  name: "arrow-down-from-cloud",
   paths: [
     {
       d: "M13.553 3.161A3.502 3.502 0 0 1 12.5 10H9.75V8.5h2.75a2 2 0 1 0 0-4h-.05a2.5 2.5 0 0 0-3.881-1.55A3 3 0 0 0 6 1.5a3 3 0 0 0-2.976 2.62A2.251 2.251 0 0 0 3.75 8.5h2.5V10h-2.5a3.75 3.75 0 0 1-2.026-6.906 4.5 4.5 0 0 1 7.259-1.963 4 4 0 0 1 4.57 2.03",

@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viDiceOne: {
-  name: "dice_one";
+  name: "dice-one";
   paths: IValkyriePath[];
 } = {
-  name: "dice_one",
+  name: "dice-one",
   paths: [
     { d: "M8 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2" },
     {

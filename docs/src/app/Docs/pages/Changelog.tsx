@@ -23,6 +23,7 @@ export default function Changelog() {
           "React 16.14 or newer is now explicitly required.",
           "All CSS now lives in the `valkyrie` cascade layer, so your own CSS overrides it without needing a more specific selector.",
           "The `Valkyrie` component now renders the icon's SVG itself instead of injecting it as HTML.",
+          "The `name` of an icon now matches its file name, for example `arrow-up` instead of `arrow_up`.",
         ]}
         removed={[
           "`valkyrieSet` is no longer exported from the main entry. Import it from `@sippy-platform/valkyrie/set` instead.",

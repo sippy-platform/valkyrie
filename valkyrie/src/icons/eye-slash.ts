@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viEyeSlash: {
-  name: "eye_slash";
+  name: "eye-slash";
   paths: IValkyriePath[];
 } = {
-  name: "eye_slash",
+  name: "eye-slash",
   paths: [
     {
       d: "M1.28.22A.75.75 0 1 0 .22 1.28l2.093 2.094A7.98 7.98 0 0 0 .062 8a8 8 0 0 0 12.47 5.593l2.188 2.187a.75.75 0 1 0 1.06-1.06zm10.17 12.29A6.502 6.502 0 0 1 1.577 8a6.48 6.48 0 0 1 1.797-3.566L4.69 5.752a4 4 0 0 0 5.557 5.557zM5.783 6.844l3.373 3.373a2.5 2.5 0 0 1-3.373-3.373M7.15 4.09l4.76 4.759Q12 8.437 12 8a4 4 0 0 0-4.85-3.91",

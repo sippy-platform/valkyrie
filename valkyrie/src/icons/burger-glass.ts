@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viBurgerGlass: {
-  name: "burger_glass";
+  name: "burger-glass";
   paths: IValkyriePath[];
 } = {
-  name: "burger_glass",
+  name: "burger-glass",
   paths: [
     {
       d: "M13.327 13.5h-2.45a3.4 3.4 0 0 1-.874 1.5h3.324a1.75 1.75 0 0 0 1.744-1.61l.918-11.472A.85.85 0 0 0 15.142 1H6.858a.85.85 0 0 0-.847.918l.253 3.164c.967.133 1.842.43 2.584.918h5.31l-.582 7.27a.25.25 0 0 1-.25.23m-5.605-9-.16-2h6.876l-.16 2z",

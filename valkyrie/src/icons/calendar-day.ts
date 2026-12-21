@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viCalendarDay: {
-  name: "calendar_day";
+  name: "calendar-day";
   paths: IValkyriePath[];
 } = {
-  name: "calendar_day",
+  name: "calendar-day",
   paths: [
     {
       d: "M4 7.75A.75.75 0 0 1 4.75 7h6.5a.75.75 0 0 1 0 1.5h-6.5A.75.75 0 0 1 4 7.75M5 9.5a1 1 0 0 0-1 1v.5a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-.5a1 1 0 0 0-1-1z",

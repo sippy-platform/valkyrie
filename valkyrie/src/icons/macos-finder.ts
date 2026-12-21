@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viMacosFinder: {
-  name: "macos_finder";
+  name: "macos-finder";
   paths: IValkyriePath[];
 } = {
-  name: "macos_finder",
+  name: "macos-finder",
   paths: [
     {
       d: "M4.75 4.25A.75.75 0 0 1 5.5 5v1A.75.75 0 0 1 4 6V5a.75.75 0 0 1 .75-.75m6.5 0A.75.75 0 0 1 12 5v1a.75.75 0 0 1-1.5 0V5a.75.75 0 0 1 .75-.75",

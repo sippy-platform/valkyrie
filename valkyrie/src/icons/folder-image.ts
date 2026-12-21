@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFolderImage: {
-  name: "folder_image";
+  name: "folder-image";
   paths: IValkyriePath[];
 } = {
-  name: "folder_image",
+  name: "folder-image",
   paths: [
     { d: "M11.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3" },
     {

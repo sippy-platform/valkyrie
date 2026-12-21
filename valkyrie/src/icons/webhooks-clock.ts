@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viWebhooksClock: {
-  name: "webhooks_clock";
+  name: "webhooks-clock";
   paths: IValkyriePath[];
 } = {
-  name: "webhooks_clock",
+  name: "webhooks-clock",
   paths: [
     {
       d: "M9.738 4.477A2 2 0 1 0 6.81 6.016a.75.75 0 0 1 .31 1.014l-.352.662-.004-.002-2.353 4.413a.75.75 0 0 1-1.324-.706L5.48 6.914a3.501 3.501 0 1 1 5.64-1.716c-.112.4-.575.537-.94.343-.367-.194-.488-.653-.441-1.064",

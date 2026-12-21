@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viChartPie: {
-  name: "chart_pie";
+  name: "chart-pie";
   paths: IValkyriePath[];
 } = {
-  name: "chart_pie",
+  name: "chart-pie",
   paths: [
     {
       d: "M15.984 7A7.504 7.504 0 0 0 8.5 0c-.281 0-.5.235-.5.517V8h7.483A.51.51 0 0 0 16 7.5q0-.252-.016-.5m-1.567-.5H9.5V1.583A6.005 6.005 0 0 1 14.417 6.5",

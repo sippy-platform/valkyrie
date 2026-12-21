@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viShieldKeyhole: {
-  name: "shield_keyhole";
+  name: "shield-keyhole";
   paths: IValkyriePath[];
 } = {
-  name: "shield_keyhole",
+  name: "shield-keyhole",
   paths: [
     { d: "M9.5 6a1.5 1.5 0 0 1-.75 1.3v1.45a.75.75 0 0 1-1.5 0V7.3A1.5 1.5 0 1 1 9.5 6" },
     {

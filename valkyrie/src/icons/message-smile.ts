@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viMessageSmile: {
-  name: "message_smile";
+  name: "message-smile";
   paths: IValkyriePath[];
 } = {
-  name: "message_smile",
+  name: "message-smile",
   paths: [
     {
       d: "M10 3a1 1 0 1 0 0 2 1 1 0 0 0 0-2M5.053 7.817C5.98 8.59 6.974 9.03 8.03 9.03s2.05-.441 2.978-1.213c.318-.265.315-.744.022-1.037s-.764-.287-1.088-.03c-.696.553-1.332.78-1.912.78s-1.215-.227-1.911-.78c-.325-.257-.796-.263-1.089.03s-.295.772.023 1.037M5 4a1 1 0 1 1 2 0 1 1 0 0 1-2 0",

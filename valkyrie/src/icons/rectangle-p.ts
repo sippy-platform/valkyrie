@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viRectangleP: {
-  name: "rectangle_p";
+  name: "rectangle-p";
   paths: IValkyriePath[];
 } = {
-  name: "rectangle_p",
+  name: "rectangle-p",
   paths: [
     { d: "M6.25 4a.75.75 0 0 0-.75.75v6.5a.75.75 0 0 0 1.5 0V9h1.5a2.5 2.5 0 0 0 0-5zM8.5 7.5H7v-2h1.5a1 1 0 0 1 0 2" },
     {

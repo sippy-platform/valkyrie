@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFileZip: {
-  name: "file_zip";
+  name: "file-zip";
   paths: IValkyriePath[];
 } = {
-  name: "file_zip",
+  name: "file-zip",
   paths: [
     {
       d: "M6 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1zm-.5 2.5A.5.5 0 0 1 6 5h1a.5.5 0 0 1 0 1H6a.5.5 0 0 1-.5-.5M6.25 7a.75.75 0 0 0-.732.587l-.375 1.687a1.39 1.39 0 1 0 2.714 0l-.375-1.687A.75.75 0 0 0 6.75 7z",

@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viValkyrieSword: {
-  name: "valkyrie_sword";
+  name: "valkyrie-sword";
   paths: IValkyriePath[];
 } = {
-  name: "valkyrie_sword",
+  name: "valkyrie-sword",
   paths: [
     { d: "M8 0a.75.75 0 0 1 .75.75v8.402L8 9.55l-.75-.397V.75A.75.75 0 0 1 8 0" },
     {

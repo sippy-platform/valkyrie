@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viChalkboardPerson: {
-  name: "chalkboard_person";
+  name: "chalkboard-person";
   paths: IValkyriePath[];
 } = {
-  name: "chalkboard_person",
+  name: "chalkboard-person",
   paths: [
     {
       d: "M13 9.5v-.75A1.75 1.75 0 0 0 11.25 7h-1.5A1.75 1.75 0 0 0 8 8.75v.75h-.35c-.146.492-.398.94-.73 1.315A20 20 0 0 1 8.044 11H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3.248a3.5 3.5 0 0 1 1.5-.242V2a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5zm-3.5-.75a.25.25 0 0 1 .25-.25h1.5a.25.25 0 0 1 .25.25v.75h-2z",

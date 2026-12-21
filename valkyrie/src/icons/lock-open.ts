@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viLockOpen: {
-  name: "lock_open";
+  name: "lock-open";
   paths: IValkyriePath[];
 } = {
-  name: "lock_open",
+  name: "lock-open",
   paths: [
     { d: "M9.25 9.25c0 .409-.196.772-.5 1v2a.75.75 0 0 1-1.5 0v-2a1.25 1.25 0 1 1 2-1" },
     {

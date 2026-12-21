@@ -1,10 +1,10 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viAddressBook: {
-  name: "address_book";
+  name: "address-book";
   paths: IValkyriePath[];
 } = {
-  name: "address_book",
+  name: "address-book",
   paths: [
     {
       d: "M8.5 6.25a1.75 1.75 0 1 1-3.5 0 1.75 1.75 0 0 1 3.5 0m-5.018 4.557c-.308-.436-.322-1.11.185-1.279a9.75 9.75 0 0 1 6.166 0c.507.17.493.843.185 1.279A4 4 0 0 1 6.75 12.5a4 4 0 0 1-3.268-1.693",
