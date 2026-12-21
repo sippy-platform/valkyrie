@@ -12,8 +12,6 @@ export function useFilters() {
     categories: [] as string[],
   };
 
-  const [searchValue, setSearchValue] = useState("");
-
   const query = useMemo(() => {
     const page = Number(searchParams.get("page") ?? initial.page);
     const search = searchParams.get("search") ?? initial.search;
@@ -21,6 +19,16 @@ export function useFilters() {
 
     return { page, search, categories };
   }, [initial.page, initial.search, searchParams]);
+
+  // The input value runs ahead of the debounced URL while typing; start from the URL so ?search= links fill the box
+  const [searchValue, setSearchValue] = useState(query.search);
+  const [syncedSearch, setSyncedSearch] = useState(query.search);
+
+  // When the URL's search changes on its own (back/forward, a link), show it in the box
+  if (query.search !== syncedSearch) {
+    setSyncedSearch(query.search);
+    setSearchValue(query.search);
+  }
 
   const debouncedUpdate = useDebouncedCallback(
     (updater: (params: URLSearchParams) => void) => {
@@ -74,15 +82,13 @@ export function useFilters() {
   );
 
   const resetQuery = useCallback(() => {
+    setSearchValue("");
     debouncedUpdate((params) => {
-      params.set("page", String(initial.page));
-
       params.delete("search");
       params.delete("page");
       params.delete("categories");
-      setSearchValue("");
     });
-  }, [debouncedUpdate, initial.page]);
+  }, [debouncedUpdate]);
 
   return {
     query,
