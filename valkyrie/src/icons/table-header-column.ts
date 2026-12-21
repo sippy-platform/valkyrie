@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viTableHeaderColumn: {
+  name: "table-header-column";
+  paths: IValkyriePath[];
+} = {
+  name: "table-header-column",
+  paths: [
+    {
+      d: "M1 12.25A2.75 2.75 0 0 0 3.75 15h8.5A2.75 2.75 0 0 0 15 12.25v-8.5A2.75 2.75 0 0 0 12.25 1h-8.5A2.75 2.75 0 0 0 1 3.75zm4-3.5h3.5v4.75H5zm3.5-1.5H5V2.5h3.5zm1.5 0V2.5h2.25c.69 0 1.25.56 1.25 1.25v3.5zm0 1.5h3.5v3.5c0 .69-.56 1.25-1.25 1.25H10z",
+    },
+  ],
+};

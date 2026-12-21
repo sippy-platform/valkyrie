@@ -5,16 +5,10 @@ packages:
 catalog:
   react: ^19.3.1
   react-dom: ^19.3.1
-  "@types/react": ^19.3.0
-  typescript: ^7.0.2
-  oxfmt: ^0.76.0
-  oxlint: ^1.91.0
-
-# tsup 9 bundles rollup-plugin-dts, which needs the TypeScript compiler API.
-# TypeScript 7 no longer ships it, so the library build stays on TypeScript 6.
-catalogs:
-  ts6:
-    typescript: ^6.0.3
+  "@types/react": ^19.3.4
+  typescript: ^7.1.2
+  oxfmt: ^0.83.0
+  oxlint: ^1.98.0
 
 minimumReleaseAge: 0
 

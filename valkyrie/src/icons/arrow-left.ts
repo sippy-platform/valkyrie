@@ -1,0 +1,14 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viArrowLeft: {
+  name: "arrow-left";
+  paths: IValkyriePath[];
+} = {
+  name: "arrow-left",
+  paths: [
+    {
+      d: "M7.53 2.22a.75.75 0 0 1 0 1.06L3.56 7.25h10.69a.75.75 0 0 1 0 1.5H3.56l3.97 3.97a.75.75 0 1 1-1.06 1.06L1.22 8.53a.75.75 0 0 1 0-1.06l5.25-5.25a.75.75 0 0 1 1.06 0",
+      fillRule: "evenodd",
+    },
+  ],
+};

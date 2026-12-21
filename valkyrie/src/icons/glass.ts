@@ -1,0 +1,13 @@
+// Generated file, run `pnpm icons`
+import type { IValkyriePath } from "../types.js";
+export const viGlass: {
+  name: "glass";
+  paths: IValkyriePath[];
+} = {
+  name: "glass",
+  paths: [
+    {
+      d: "M2.061 1.379A1.25 1.25 0 0 1 3.304 0h9.392c.74 0 1.32.641 1.243 1.379l-1.35 13.051a1.75 1.75 0 0 1-1.74 1.57H5.151a1.75 1.75 0 0 1-1.74-1.57zm1.52.121.285 2.75h8.268l.284-2.75zm8.398 4.25H4.02l.882 8.526a.25.25 0 0 0 .249.224h5.696a.25.25 0 0 0 .249-.224z",
+    },
+  ],
+};

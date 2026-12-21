@@ -1,3 +1,5 @@
+import { basename } from "node:path";
+
 export default {
   multipass: true,
   js2svg: {
@@ -16,6 +18,13 @@ export default {
     },
     "cleanupListOfValues",
     {
+      name: "prefixIds",
+      params: {
+        delim: "-",
+        prefix: (_node, info) => `vi-${basename(info.path, ".svg")}`,
+      },
+    },
+    {
       name: "removeAttrs",
       params: {
         attrs: ["clip-rule", "data-name", "fill"],
@@ -28,7 +37,6 @@ export default {
         attributes: {
           xmlns: "http://www.w3.org/2000/svg",
           fill: "currentColor",
-          class: "vi",
           viewBox: "0 0 16 16",
         },
       },
