@@ -102,3 +102,17 @@
   animation-duration: var(--vi-animation-duration, 1s);
   animation-iteration-count: var(--vi-animation-iteration-count, infinite);
 }
+
+/* Respect the user's motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .vi-spin,
+  .vi-beat,
+  .vi-fade,
+  .vi-bounce {
+    animation: none;
+  }
+
+  .vi-rotate {
+    transition: none;
+  }
+}
