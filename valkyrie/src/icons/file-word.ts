@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFileWord: {
-  name: "file-word";
-  paths: IValkyriePath[];
+  readonly name: "file-word";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "file-word",
   paths: [

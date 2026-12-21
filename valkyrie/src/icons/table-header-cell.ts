@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viTableHeaderCell: {
-  name: "table-header-cell";
-  paths: IValkyriePath[];
+  readonly name: "table-header-cell";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "table-header-cell",
   paths: [

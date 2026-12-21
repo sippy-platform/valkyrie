@@ -1,11 +1,11 @@
-import { type ComponentPropsWithoutRef, type CSSProperties, forwardRef } from "react";
+import { type ComponentPropsWithoutRef, type CSSProperties, forwardRef, useEffect } from "react";
 
 import { viCircleQuestion } from "./icons/circle-question.js";
 
-import type { IValkyrie } from "./types.js";
+import type { IValkyrieIcon } from "./types.js";
 
 interface ValkyrieProps {
-  icon?: IValkyrie;
+  icon?: IValkyrieIcon;
   rotate?: number | false;
   flip?: true | "x" | "y" | false;
   spin?: boolean | "pulse";
@@ -44,6 +44,20 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
   // Use fallback icon if icon is not provided or invalid
   const isFallback = !icon?.paths?.length;
   const resolvedIcon = isFallback ? viCircleQuestion : icon;
+
+  // The pulsing fallback is easy to miss in a busy UI, so say what went wrong.
+  // This runs in an effect to warn once per icon instead of on every render.
+  useEffect(() => {
+    if (!isFallback) {
+      return;
+    }
+
+    if (icon === undefined || icon === null) {
+      console.warn("Valkyrie: no `icon` was passed, so the fallback icon is shown instead.");
+    } else {
+      console.warn("Valkyrie: the `icon` passed is not a Valkyrie icon, so the fallback icon is shown instead.", icon);
+    }
+  }, [icon, isFallback]);
 
   const isLabelled = !!(spanProps["aria-label"] || spanProps["aria-labelledby"] || spanProps.title);
   const a11yProps = isLabelled ? { role: "img" } : { "aria-hidden": true };

@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viVoicemail: {
-  name: "voicemail";
-  paths: IValkyriePath[];
+  readonly name: "voicemail";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "voicemail",
   paths: [

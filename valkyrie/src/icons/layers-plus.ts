@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viLayersPlus: {
-  name: "layers-plus";
-  paths: IValkyriePath[];
+  readonly name: "layers-plus";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "layers-plus",
   paths: [

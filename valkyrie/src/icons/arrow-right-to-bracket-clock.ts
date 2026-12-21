@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viArrowRightToBracketClock: {
-  name: "arrow-right-to-bracket-clock";
-  paths: IValkyriePath[];
+  readonly name: "arrow-right-to-bracket-clock";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "arrow-right-to-bracket-clock",
   paths: [

@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viGripDotsH: {
-  name: "grip-dots-h";
-  paths: IValkyriePath[];
+  readonly name: "grip-dots-h";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "grip-dots-h",
   paths: [

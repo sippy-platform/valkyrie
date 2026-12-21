@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viTableColumnInsertLeft: {
-  name: "table-column-insert-left";
-  paths: IValkyriePath[];
+  readonly name: "table-column-insert-left";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "table-column-insert-left",
   paths: [

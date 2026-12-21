@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFingerprint: {
-  name: "fingerprint";
-  paths: IValkyriePath[];
+  readonly name: "fingerprint";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "fingerprint",
   paths: [

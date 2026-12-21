@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viSpeakerGrill: {
-  name: "speaker-grill";
-  paths: IValkyriePath[];
+  readonly name: "speaker-grill";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "speaker-grill",
   paths: [

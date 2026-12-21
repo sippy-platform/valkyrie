@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viOrderNumericalDesc: {
-  name: "order-numerical-desc";
-  paths: IValkyriePath[];
+  readonly name: "order-numerical-desc";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "order-numerical-desc",
   paths: [

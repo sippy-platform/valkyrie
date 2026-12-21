@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viAlignJustify: {
-  name: "align-justify";
-  paths: IValkyriePath[];
+  readonly name: "align-justify";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "align-justify",
   paths: [

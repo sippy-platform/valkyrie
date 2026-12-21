@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viAlignContentEnd: {
-  name: "align-content-end";
-  paths: IValkyriePath[];
+  readonly name: "align-content-end";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "align-content-end",
   paths: [

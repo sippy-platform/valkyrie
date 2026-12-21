@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viReact: {
-  name: "react";
-  paths: IValkyriePath[];
+  readonly name: "react";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "react",
   paths: [

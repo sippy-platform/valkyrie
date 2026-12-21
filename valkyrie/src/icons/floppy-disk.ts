@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viFloppyDisk: {
-  name: "floppy-disk";
-  paths: IValkyriePath[];
+  readonly name: "floppy-disk";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "floppy-disk",
   paths: [

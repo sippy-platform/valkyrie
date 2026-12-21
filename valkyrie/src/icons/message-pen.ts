@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viMessagePen: {
-  name: "message-pen";
-  paths: IValkyriePath[];
+  readonly name: "message-pen";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "message-pen",
   paths: [

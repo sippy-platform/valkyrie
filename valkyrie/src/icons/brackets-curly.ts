@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viBracketsCurly: {
-  name: "brackets-curly";
-  paths: IValkyriePath[];
+  readonly name: "brackets-curly";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "brackets-curly",
   paths: [

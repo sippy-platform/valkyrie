@@ -1,11 +1,11 @@
 import { useCallback, useMemo } from "react";
 
-import { type IValkyrie } from "@sippy-platform/valkyrie";
+import { type IValkyrieIcon } from "@sippy-platform/valkyrie";
 
 interface ISeachResults {
   categories: string[];
   component: string;
-  icon: IValkyrie;
+  icon: IValkyrieIcon;
   slug: string;
   tags: string[];
   _score: number;
@@ -16,7 +16,7 @@ export default function useSearch(
     | {
         categories: string[];
         component: string;
-        icon: IValkyrie;
+        icon: IValkyrieIcon;
         slug: string;
         tags: string[];
       }[]

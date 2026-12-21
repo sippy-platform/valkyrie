@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viChrome: {
-  name: "chrome";
-  paths: IValkyriePath[];
+  readonly name: "chrome";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "chrome",
   paths: [

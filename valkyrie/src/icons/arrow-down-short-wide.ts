@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viArrowDownShortWide: {
-  name: "arrow-down-short-wide";
-  paths: IValkyriePath[];
+  readonly name: "arrow-down-short-wide";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "arrow-down-short-wide",
   paths: [

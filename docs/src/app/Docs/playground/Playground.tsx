@@ -1,13 +1,13 @@
 import { type ReactNode, useMemo, useState } from "react";
 
 import { Field, Toggle, ToggleGroup } from "@base-ui/react";
-import Valkyrie, { viBroom, type IValkyrie } from "@sippy-platform/valkyrie";
+import Valkyrie, { viBroom, type IValkyrieIcon } from "@sippy-platform/valkyrie";
 import clsx from "clsx";
 
 import Codeblock from "@/design/components/Codeblock";
 
 export interface IPlaygroundConfig {
-  icons: IValkyrie[];
+  icons: readonly IValkyrieIcon[];
   properties?: IIconProperties[];
   cssVariables?: IIconCssVariables[];
 }

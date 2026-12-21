@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viGithub: {
-  name: "github";
-  paths: IValkyriePath[];
+  readonly name: "github";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "github",
   paths: [

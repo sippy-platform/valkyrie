@@ -1,8 +1,8 @@
 // Generated file, run `pnpm icons`
 import type { IValkyriePath } from "../types.js";
 export const viListBarChart: {
-  name: "list-bar-chart";
-  paths: IValkyriePath[];
+  readonly name: "list-bar-chart";
+  readonly paths: readonly IValkyriePath[];
 } = {
   name: "list-bar-chart",
   paths: [
