@@ -63,7 +63,7 @@
     "typescript": "catalog:"
   },
   "peerDependencies": {
-    "react": ">=16.x"
+    "react": ">=16.14.0"
   },
   "browserslist": {
     "production": [
@@ -71,11 +71,6 @@
       "not dead",
       "not ie <= 11"
     ]
-  },
-  "engines": {
-    "node": ">=24",
-    "npm": "use pnpm",
-    "pnpm": ">=11"
   },
   "packageManager": "pnpm@11.10.0"
 }
