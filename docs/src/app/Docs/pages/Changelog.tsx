@@ -18,6 +18,7 @@ export default function Changelog() {
           "The SVG of an icon no longer has the `vi` class.",
           "CSS transitions are no longer inherited from the parent element.",
           "React 16.14 or newer is now explicitly required.",
+          "All CSS now lives in the `valkyrie` cascade layer, so your own CSS overrides it without needing a more specific selector.",
         ]}
         fixed={[
           "Fixes a bug where Valkyrie would crash if you passed `children` to it.",
