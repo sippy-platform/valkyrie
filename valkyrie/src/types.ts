@@ -206,7 +206,6 @@ export type IValkyrieName =
   | "life-ring"
   | "lightbulb-on"
   | "lightbulb"
-  | "line"
   | "linkedin"
   | "list-bar-chart"
   | "list-checks-xmark"

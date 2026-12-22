@@ -45,7 +45,7 @@ export default function PageFade() {
     <div className="flex flex-col gap-4">
       <h2 className="font-display text-3xl/6 font-medium">Fade</h2>
       <p>
-        With the <Code>fade</Code> property gives you a basic fade animation.
+        The <Code>fade</Code> property gives you a basic fade animation.
       </p>
 
       <Playground config={playgroundConfig} />

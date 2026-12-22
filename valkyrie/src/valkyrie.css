@@ -53,6 +53,11 @@
     vertical-align: 0;
     flex-shrink: 0;
     rotate: var(--vi-rotate, 0deg);
+
+    --_vi-spin: initial;
+    --_vi-beat: initial;
+    --_vi-fade: initial;
+    --_vi-bounce: initial;
   }
 
   /* Fill the icon box exactly, without the inline baseline gap below the SVG */
@@ -78,36 +83,37 @@
   }
 
   /* Animation classes */
+  .vi-spin,
+  .vi-beat,
+  .vi-fade,
+  .vi-bounce {
+    animation: var(--_vi-spin, none), var(--_vi-beat, none), var(--_vi-fade, none), var(--_vi-bounce, none);
+    animation-composition: replace, add, replace, replace;
+  }
+
   .vi-spin {
-    animation-name: vi-spin-animation;
-    animation-timing-function: var(--vi-animation-timing-function, linear);
-    animation-duration: var(--vi-animation-duration, 2s);
-    animation-iteration-count: var(--vi-animation-iteration-count, infinite);
+    --_vi-spin: vi-spin-animation var(--vi-animation-duration, 2s) var(--vi-animation-timing-function, linear)
+      var(--vi-animation-iteration-count, infinite);
   }
 
   .vi-spin-pulse {
-    --vi-animation-timing-function: steps(var(--vi-animation-pulse-steps, 8));
-    --vi-animation-duration: 1s;
+    --_vi-spin: vi-spin-animation var(--vi-animation-duration, 1s)
+      var(--vi-animation-timing-function, steps(var(--vi-animation-pulse-steps, 8)))
+      var(--vi-animation-iteration-count, infinite);
   }
 
   .vi-beat {
-    animation-name: vi-beat-animation;
-    animation-timing-function: var(--vi-animation-timing-function, ease-in-out);
-    animation-duration: var(--vi-animation-duration, 1s);
-    animation-iteration-count: var(--vi-animation-iteration-count, infinite);
+    --_vi-beat: vi-beat-animation var(--vi-animation-duration, 1s) var(--vi-animation-timing-function, ease-in-out)
+      var(--vi-animation-iteration-count, infinite);
   }
 
   .vi-fade {
-    animation-name: vi-fade-animation;
-    animation-timing-function: var(--vi-animation-timing-function, ease-in-out);
-    animation-duration: var(--vi-animation-duration, 1.5s);
-    animation-iteration-count: var(--vi-animation-iteration-count, infinite);
+    --_vi-fade: vi-fade-animation var(--vi-animation-duration, 1.5s) var(--vi-animation-timing-function, ease-in-out)
+      var(--vi-animation-iteration-count, infinite);
   }
 
   .vi-bounce {
-    animation-name: vi-bounce-animation;
-    animation-duration: var(--vi-animation-duration, 1s);
-    animation-iteration-count: var(--vi-animation-iteration-count, infinite);
+    --_vi-bounce: vi-bounce-animation var(--vi-animation-duration, 1s) var(--vi-animation-iteration-count, infinite);
   }
 
   /* Respect the user's motion preference */

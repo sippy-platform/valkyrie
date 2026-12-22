@@ -1,7 +1,7 @@
 {
   "title": "Order alphabetical desc",
   "categories": ["arrows"],
-  "tags": ["sort-alphabetical-up"],
+  "tags": ["sort-alphabetical-down"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

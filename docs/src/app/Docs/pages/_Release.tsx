@@ -9,6 +9,7 @@ import Amicon, {
   viPlus,
   viTrashCan,
   type IValkyrieIcon,
+  type IValkyrieName,
 } from "@sippy-platform/valkyrie";
 
 import icons from "@/data/icons";
@@ -32,8 +33,9 @@ type ReleaseProps = {
   fixed?: string[];
   removed?: string[];
   docs?: string[];
-  newIcons?: string[];
-  updatedIcons?: string[];
+  // Current icon names, also for icons that were renamed later, so the type check catches names that no longer exist
+  newIcons?: IValkyrieName[];
+  updatedIcons?: IValkyrieName[];
   renamedIcons?: { old: string; new: string }[];
   removedIcons?: string[];
 };
@@ -53,8 +55,8 @@ export default function Release({
   renamedIcons,
   removedIcons,
 }: ReleaseProps) {
-  const newList = useMemo(() => icons.filter((icon) => newIcons?.includes(icon.slug)), [newIcons]);
-  const updateList = useMemo(() => icons.filter((icon) => updatedIcons?.includes(icon.slug)), [updatedIcons]);
+  const newList = useMemo(() => icons.filter((icon) => newIcons?.includes(icon.icon.name)), [newIcons]);
+  const updateList = useMemo(() => icons.filter((icon) => updatedIcons?.includes(icon.icon.name)), [updatedIcons]);
 
   return (
     <div className="flex flex-col gap-6 rounded-lg border border-zinc-200 bg-white p-6 shadow-md shadow-zinc-100">

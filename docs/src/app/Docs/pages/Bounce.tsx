@@ -35,7 +35,7 @@ export default function PageBounce() {
     <div className="flex flex-col gap-4">
       <h2 className="font-display text-3xl font-medium">Bounce</h2>
       <p>
-        With the <Code>fade</Code> property gives you a basic fade animation.
+        The <Code>bounce</Code> property gives you a basic bounce animation.
       </p>
 
       <Playground config={playgroundConfig} />

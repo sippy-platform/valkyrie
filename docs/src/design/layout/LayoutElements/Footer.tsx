@@ -15,7 +15,7 @@ export default function Footer() {
               className="flex flex-row items-center gap-2 rounded-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-blue-600"
             >
               <Valkryie icon={viValkyrieSword} className="text-4xl" />
-              <span className="hiddem font-display text-3xl lg:block">
+              <span className="font-display hidden text-3xl lg:block">
                 Valkyrie <span className="text-sm font-light opacity-50">v{pkg.version}</span>
               </span>
             </NavLink>

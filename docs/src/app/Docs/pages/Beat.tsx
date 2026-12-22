@@ -45,7 +45,7 @@ export default function PageBeat() {
     <div className="flex flex-col gap-4">
       <h2 className="font-display text-3xl font-medium">Beat</h2>
       <p>
-        With the <Code>beat</Code> property gives you a basic beat animation.
+        The <Code>beat</Code> property gives you a basic beat animation.
       </p>
 
       <Playground config={playgroundConfig} />

@@ -4,6 +4,15 @@ export default function Changelog() {
   return (
     <div className="flex flex-col gap-4">
       <Release
+        name="Valkyrie 2.0.1"
+        version="2.0.1"
+        date="22 December 2026"
+        added={["All animations can now be combined with each other."]}
+        fixed={["Fixes an error when importing Valkyrie in React Server Components."]}
+        docs={["Updated tags for many icons to make icons easier to find."]}
+        removedIcons={["line"]}
+      />
+      <Release
         name="Valkyrie 2.0"
         version="2.0.0"
         date="21 December 2026"
@@ -22,7 +31,7 @@ export default function Changelog() {
           "Animation names are now prefixed with `vi-`, for example `vi-spin-animation`, so they no longer clash with your own CSS.",
           "The SVG of an icon no longer has the `vi` class.",
           "CSS transitions are no longer inherited from the parent element.",
-          "React 16.14 or newer is now explicitly required.",
+          "React 18 or newer is now explicitly required.",
           "All CSS now lives in the `valkyrie` cascade layer, so your own CSS overrides it without needing a more specific selector.",
           "The `Valkyrie` component now renders the icon's SVG itself instead of injecting it as HTML.",
           "The `name` of an icon now matches its file name, for example `arrow-up` instead of `arrow_up`.",
@@ -97,7 +106,7 @@ export default function Changelog() {
           "arrows-up-right-and-down-left-from-center",
           "arrows-up-right-and-down-left-to-center",
           "bars-uneven",
-          "bel",
+          "bell",
           "broom",
           "burger-glass",
           "calendar-arrow-to-day",
@@ -144,8 +153,8 @@ export default function Changelog() {
           "folder-open",
           "folder-plus",
           "glass",
+          "grip-dots-h",
           "grip-dots-v",
-          "grip-dots",
           "horizontal-line",
           "id-card-slash",
           "input",
@@ -155,7 +164,7 @@ export default function Changelog() {
           "keyboard",
           "life-ring",
           "list-bar-chart",
-          "list-chekcs-xmark",
+          "list-checks-xmark",
           "magnifying-glass-min",
           "magnifying-glass-plus",
           "microphone-slash",
@@ -267,7 +276,7 @@ export default function Changelog() {
           { old: "user-plus", new: "person-plus" },
           { old: "user", new: "person" },
           { old: "users", new: "people" },
-          { old: "volumne-none", new: "volume-slash" },
+          { old: "volume-none", new: "volume-slash" },
         ]}
       />
     </div>

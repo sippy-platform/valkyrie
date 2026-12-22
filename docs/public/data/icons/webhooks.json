@@ -1,7 +1,7 @@
 {
   "title": "Webhooks",
   "categories": ["code-editing"],
-  "tags": [],
+  "tags": ["api", "integration", "automation"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }
