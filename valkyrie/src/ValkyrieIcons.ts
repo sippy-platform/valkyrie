@@ -200,7 +200,6 @@ export { viLayers } from "./icons/layers.js";
 export { viLifeRing } from "./icons/life-ring.js";
 export { viLightbulbOn } from "./icons/lightbulb-on.js";
 export { viLightbulb } from "./icons/lightbulb.js";
-export { viLine } from "./icons/line.js";
 export { viLinkedin } from "./icons/linkedin.js";
 export { viListBarChart } from "./icons/list-bar-chart.js";
 export { viListChecksXmark } from "./icons/list-checks-xmark.js";

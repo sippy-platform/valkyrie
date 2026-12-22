@@ -8,6 +8,7 @@ export default function Changelog() {
         version="2.0.1"
         date="22 December 2026"
         fixed={["Fixes an error when importing Valkyrie in React Server Components."]}
+        removedIcons={["line"]}
       />
       <Release
         name="Valkyrie 2.0"

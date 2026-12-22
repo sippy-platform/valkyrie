@@ -199,7 +199,6 @@ import {
   viLifeRing,
   viLightbulbOn,
   viLightbulb,
-  viLine,
   viLinkedin,
   viListBarChart,
   viListChecksXmark,
@@ -1652,7 +1651,7 @@ const icons = [
   },
   {
     component: "viHorizontalLine",
-    categories: ["layout-design", "punctuation-symbols"],
+    categories: ["layout-design", "punctuation-symbols", "shapes"],
     tags: ["rule"],
     slug: "horizontal-line",
     icon: viHorizontalLine,
@@ -1768,13 +1767,6 @@ const icons = [
     tags: ["light", "lamp", "idea"],
     slug: "lightbulb",
     icon: viLightbulb,
-  },
-  {
-    component: "viLine",
-    categories: ["shapes", "layout-design"],
-    tags: [],
-    slug: "line",
-    icon: viLine,
   },
   {
     component: "viLinkedin",

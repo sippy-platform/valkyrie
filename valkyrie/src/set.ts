@@ -199,7 +199,6 @@ import { viLayers } from "./icons/layers.js";
 import { viLifeRing } from "./icons/life-ring.js";
 import { viLightbulbOn } from "./icons/lightbulb-on.js";
 import { viLightbulb } from "./icons/lightbulb.js";
-import { viLine } from "./icons/line.js";
 import { viLinkedin } from "./icons/linkedin.js";
 import { viListBarChart } from "./icons/list-bar-chart.js";
 import { viListChecksXmark } from "./icons/list-checks-xmark.js";
@@ -568,7 +567,6 @@ export const valkyrieSet = [
   viLifeRing,
   viLightbulbOn,
   viLightbulb,
-  viLine,
   viLinkedin,
   viListBarChart,
   viListChecksXmark,
