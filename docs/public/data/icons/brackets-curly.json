@@ -1,7 +1,7 @@
 {
   "title": "Brackets curly",
   "categories": ["code-editing", "punctuation-symbols"],
-  "tags": [],
+  "tags": ["braces", "json", "object", "variable"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

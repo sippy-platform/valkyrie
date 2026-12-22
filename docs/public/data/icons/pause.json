@@ -1,7 +1,7 @@
 {
   "title": "Pause",
   "categories": ["media"],
-  "tags": [],
+  "tags": ["break", "hold", "player"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

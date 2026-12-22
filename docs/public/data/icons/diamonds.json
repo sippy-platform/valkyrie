@@ -1,7 +1,7 @@
 {
   "title": "Diamonds",
-  "categories": [],
-  "tags": [],
+  "categories": ["shapes", "design"],
+  "tags": ["pattern", "components", "rhombus"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

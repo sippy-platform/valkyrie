@@ -1,7 +1,7 @@
 {
   "title": "Address book",
   "categories": ["office-tools", "communication", "people"],
-  "tags": [],
+  "tags": ["contacts", "directory", "phonebook"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

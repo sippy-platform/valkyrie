@@ -1,7 +1,7 @@
 {
   "title": "Repeat",
   "categories": ["media", "arrows"],
-  "tags": [],
+  "tags": ["loop", "replay", "cycle", "player"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

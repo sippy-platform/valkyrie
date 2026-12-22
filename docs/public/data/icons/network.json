@@ -1,7 +1,7 @@
 {
   "title": "Network",
   "categories": ["charts", "science", "communication"],
-  "tags": [],
+  "tags": ["nodes", "graph", "connections", "topology"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }

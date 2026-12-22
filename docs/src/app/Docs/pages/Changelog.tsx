@@ -9,6 +9,7 @@ export default function Changelog() {
         date="22 December 2026"
         added={["All animations can now be combined with each other."]}
         fixed={["Fixes an error when importing Valkyrie in React Server Components."]}
+        docs={["Updated tags for many icons to make icons easier to find."]}
         removedIcons={["line"]}
       />
       <Release

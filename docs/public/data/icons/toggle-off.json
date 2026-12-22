@@ -1,7 +1,7 @@
 {
   "title": "Toggle off",
   "categories": ["toggle"],
-  "tags": [],
+  "tags": ["switch", "disabled", "inactive"],
   "created": "1.0.0",
   "updated": "1.0.0"
 }
