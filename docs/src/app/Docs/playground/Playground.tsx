@@ -119,7 +119,7 @@ export default function Playground({ config }: IPlaygroundProps) {
         <div className="flex grow items-center justify-center text-4xl">
           <Valkyrie icon={icon} {...iconProperties} style={playgroundCssVariable} />
         </div>
-        <Codeblock>{`<Amicon
+        <Codeblock>{`<Valkyrie
   icon={${iconName}}${propertyParser}${
     variableParser !== ""
       ? `
@@ -204,6 +204,7 @@ export default function Playground({ config }: IPlaygroundProps) {
               <Field.Label className="text-sm font-medium">{variable.name}</Field.Label>
               <Field.Control
                 required
+                value={playgroundCssVariable[variable.name] ?? ""}
                 placeholder={variable.default.toString()}
                 onChange={(e) => setPlaygroundCssVariable((prev) => ({ ...prev, [variable.name]: e.target.value }))}
                 className="h-9 w-full rounded-md border border-zinc-200 pl-2 focus:outline-2 focus:-outline-offset-1 focus:outline-blue-600"
