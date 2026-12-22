@@ -1,4 +1,6 @@
-import { type ComponentPropsWithoutRef, type CSSProperties, forwardRef, useEffect } from "react";
+"use client";
+
+import * as React from "react";
 
 import { viCircleQuestion } from "./icons/circle-question.js";
 
@@ -15,10 +17,10 @@ interface ValkyrieProps {
 }
 
 export type ValkyrieComponentProps = ValkyrieProps &
-  Omit<ComponentPropsWithoutRef<"span">, "children" | "dangerouslySetInnerHTML">;
+  Omit<React.ComponentPropsWithoutRef<"span">, "children" | "dangerouslySetInnerHTML">;
 
-// forwardRef keeps refs working on every supported React version (>=16.14), including React 19
-const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Valkyrie(
+// forwardRef keeps refs working on every supported React version (>=18), including React 19
+const Valkyrie = React.forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Valkyrie(
   {
     flip = undefined,
     icon,
@@ -39,7 +41,7 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
     children: _children,
     dangerouslySetInnerHTML: _dangerouslySetInnerHTML,
     ...spanProps
-  } = props as ComponentPropsWithoutRef<"span">;
+  } = props as React.ComponentPropsWithoutRef<"span">;
 
   // Use fallback icon if icon is not provided or invalid
   const isFallback = !icon?.paths?.length;
@@ -47,7 +49,7 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
 
   // The pulsing fallback is easy to miss in a busy UI, so say what went wrong.
   // This runs in an effect to warn once per icon instead of on every render.
-  useEffect(() => {
+  React.useEffect(() => {
     if (!isFallback) {
       return;
     }
@@ -62,8 +64,8 @@ const Valkyrie = forwardRef<HTMLSpanElement, ValkyrieComponentProps>(function Va
   const isLabelled = !!(spanProps["aria-label"] || spanProps["aria-labelledby"] || spanProps.title);
   const a11yProps = isLabelled ? { role: "img" } : { "aria-hidden": true };
 
-  const rotateStyle: CSSProperties =
-    rotate !== undefined && rotate !== false ? ({ "--vi-rotate": `${rotate}deg` } as CSSProperties) : {};
+  const rotateStyle: React.CSSProperties =
+    rotate !== undefined && rotate !== false ? ({ "--vi-rotate": `${rotate}deg` } as React.CSSProperties) : {};
 
   const classes = [
     className,
