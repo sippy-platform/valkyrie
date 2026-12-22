@@ -163,7 +163,7 @@ export default function Changelog() {
           "keyboard",
           "life-ring",
           "list-bar-chart",
-          "list-chekcs-xmark",
+          "list-checks-xmark",
           "magnifying-glass-min",
           "magnifying-glass-plus",
           "microphone-slash",
@@ -275,7 +275,7 @@ export default function Changelog() {
           { old: "user-plus", new: "person-plus" },
           { old: "user", new: "person" },
           { old: "users", new: "people" },
-          { old: "volumne-none", new: "volume-slash" },
+          { old: "volume-none", new: "volume-slash" },
         ]}
       />
     </div>

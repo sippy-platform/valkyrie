@@ -61,7 +61,7 @@ export default function PageSpin() {
       <h3 className="font-display text-2xl font-medium">API</h3>
 
       <p>
-        When setting the property to <Code>pulse</Code>, some additional variables are avvilable while some defaults are
+        When setting the property to <Code>pulse</Code>, some additional variables are available while some defaults are
         changed.
       </p>
 
