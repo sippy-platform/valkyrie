@@ -21,7 +21,7 @@ export default function Navbar() {
               >
                 <Valkryie icon={viValkyrieSword} className="text-2xl" />
                 <span className="font-display hidden text-xl md:block">
-                  Valkryie <span className="text-sm font-light opacity-75">v{pkg.version}</span>
+                  Valkyrie <span className="text-sm font-light opacity-75">v{pkg.version}</span>
                 </span>
               </NavLink>
             </NavigationMenu.Item>
